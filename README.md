@@ -122,14 +122,28 @@ Esses valores são dados fictícios para fins acadêmicos e não devem ser inter
 
 O modelo físico foi desenvolvido no Oracle SQL Developer Data Modeler. O arquivo DDL contém a definição das tabelas, chaves primárias, chaves estrangeiras, restrições e demais estruturas do modelo.
 
-O DML foi organizado para inserir os dados dos cinco CSVs finais nas tabelas correspondentes e apresentar consultas SQL para responder a questões de negócio.
 
-### Arquivos SQL
+## Modelagem e banco de dados
+
+O modelo físico do ElectraVia foi desenvolvido no **Oracle SQL Developer Data Modeler**, contemplando as entidades, seus atributos, chaves primárias, chaves estrangeiras, restrições e relacionamentos necessários à estruturação do banco de dados.
+
+### Diagrama da modelagem física
+
+A imagem abaixo apresenta a modelagem física completa do projeto.
+
+![Modelagem Física do ElectraVia](docs/modelagem-fisica/modelagem-fisica.png)
+
+Os arquivos originais do projeto, incluindo a estrutura editável do Oracle SQL Developer Data Modeler, estão disponíveis em `docs/modelagem-fisica/projeto-data-modeler/`.
+
+### Scripts SQL
+
+O projeto também contém scripts para criação da estrutura física, inserção dos dados e execução de consultas SQL.
 
 | Arquivo | Finalidade |
 |---|---|
 | `database/electravia_ddl.sql` | Criação da estrutura física do banco de dados |
 | `database/electravia_dml.sql` | Inserção dos dados e consultas SQL |
+
 
 O DML contém consultas para:
 
@@ -151,6 +165,14 @@ ElectraVia/
 ├── README.md
 ├── .env.example
 ├── .gitignore
+│
+├── docs/
+│   └── modelagem-fisica/
+│       ├── modelagem-fisica.png
+│       ├── modelagem-fisica.dmd
+│       ├── script_electravia.ddl
+│       └── projeto-data-modeler/
+│           └── [arquivos originais do projeto]
 │
 ├── data/
 │   ├── raw/
