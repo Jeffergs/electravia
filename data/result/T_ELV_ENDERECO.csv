@@ -1,0 +1,72 @@
+﻿id_endereco,cep,logradouro,numero,complemento,bairro,cidade,estado,latitude,longitude
+1,75667-000,Rua Piaui Qdp8 Lt,14A,,ESPLANADA,Rio Quente,GO,-17.771271,-48.755867
+5,69055-736,Avenida. Efigênio Salles,6222,,Aleixo,Manaus,AM,-3.092706,-59.989927
+8,72460-400,"Sle Q 45, St. Leste Área Industrial",1,,Gama,Brasília,DF,-15.999137,-48.052119
+10,20780-180,Rua Visconde de Itabaiana,78,,Meier,Rio de Janeiro,RJ,-22.898953,-43.267301
+15,44082-225,Avenida. Noide Ferreira De Cerqueira,4301,,Lagoa Salgada,Feira De Santana,BA,-12.256896,-38.928865
+18,89809-509,Avenida. Sen. Atilio Fontana,2050,,Efapi,Chapecó,SC,-27.095984,-52.667848
+21,98400-000,Rodovia. Gov. Leonel de Moura Brizola,4960,,Bela Vista,Frederico Westphalen,RS,-27.409961,-53.415062
+24,13209-000,Rua do Retiro,925,,Vila Virginia,Jundiaí,SP,-23.186808,-46.898581
+29,58036-575,Rua Maria José Noronha Teixeira,S/N,,Aeroclube,João Pessoa,PB,-7.086524,-34.840483
+33,74230-100,Avenida. T-63,1077,,Nova Suiça,Goiânia,GO,-16.714314,-49.269014
+35,32689-895,Rodovia. Fernão Dias,482,,Dom I. Jardim Piemonte,Betim,MG,-19.959982,-44.071813
+36,30390-003,Rodovia. Stael Mary Bicalho Motta Magalhães,421,,Belvedere,Belo Horizonte,MG,-19.976583,-43.948901
+37,29055-723,Avenida. Américo Buaiz,1285,,Enseada do Suá,Vitória,ES,-20.303706,-40.291904
+41,27910-000,Avenida. Aluizio da Silva Gomes,787,,Glória,Macaé,RJ,-22.391107,-41.808895
+45,21040-360,Avenida. Brasil,6355,,Bonsucesso,Rio de Janeiro,RJ,-22.857282,-43.247989
+46,20921-440,Campo de São Cristóvão,362,,São Cristovão,Rio de Janeiro,RJ,-22.898783,-43.222967
+48,20231-015,Avenida. República do Chile,330,,Centro,Rio de Janeiro,RJ,-22.909337,-43.184494
+49,20271-230,Avenida. Osvaldo Aranha,11,,Maracanã,Rio de Janeiro,RJ,-22.910832,-43.216849
+50,13026-121,Avenida. Princesa D'Oeste,1440,,Vila Lemos,Campinas,SP,-22.910939,-47.047213
+52,22210-015,Rua. do Russel,804,,Glória,Rio de Janeiro,RJ,-22.924464,-43.173578
+53,23880-000,Alameda Bons Ventos,S/N,,Itacuruçá,Mangaratiba,RJ,-22.925421,-43.899652
+54,22290-080,Avenida. Lauro Sodré,445,Lj 401,Botafogo,Rio de Janeiro,RJ,-22.957244,-43.179451
+55,22460-010,Rua. Jardim Botânico,657,,Jardim Botânico,Rio de Janeiro,RJ,-22.964902,-43.217787
+56,22775-040,Avenida. Alm. Júlio de Sá Bierrenbach,65,,Jacarepaguá,Rio de Janeiro,RJ,-22.972091,-43.369819
+57,22793-000,Avenida. João Cabral de Mello Neto,610,,Barra da Tijuca,Rio de Janeiro,RJ,-22.987621,-43.360986
+58,22775-900,Avenida. Ayrton Senna,2150,,Barra da Tijuca,Rio de Janeiro,RJ,-22.992763,-43.363645
+59,22640-971,Avenida. das Américas,5150,,Barra da Tijuca,Rio de Janeiro,RJ,-22.997769,-43.362851
+60,22790-879,Avenida. das Américas,10410,loja A,Barra da Tijuca,Rio de Janeiro,RJ,-22.999831,-43.492637
+61,22631-004,Avenida das Américas,4485,,Barra da Tijuca,Rio de Janeiro,RJ,-23.000677,-43.359593
+62,22640-040,Rua Helios Seelinger,155,,Barra da Tijuca,Rio de Janeiro,RJ,-23.005436,-43.313219
+63,22620-350,Avenida. Rodolfo Amoedo,300,,Barra da Tijuca,Rio de Janeiro,RJ,-23.008788,-43.316512
+64,22620-110,Avenida. Min. Ivan Lins,516,,Barra da Tijuca,Rio de Janeiro,RJ,-23.011311,-43.301481
+70,05093-905,Rua. João Tibiriçá,958,,Vila Anastácio,São Paulo,SP,-23.517031,-46.724506
+72,05314-000,Rua Major Paladino,128,,Vila Leopoldina,São Paulo,SP,-23.523348,-46.740629
+73,05005-001,Rua. Turiassu,1473,,Perdizes,São Paulo,SP,-23.530254,-46.676761
+74,18048-110,Avenida Professora Izoraida Marques Peres,770,,Parque Campolim,Sorocaba,SP,-23.536012,-47.466328
+78,01415-005,Rua. Bela Cintra,1425,,Cerqueira César,São Paulo,SP,-23.558693,-46.664027
+80,01404-200,Alameda Campinas,1435,,Jardim Paulista,São Paulo,SP,-23.572494,-46.659518
+82,04538-080,Rua Horácio Lafer,160,,Itaim Bibi,São Paulo,SP,-23.586971,-46.680929
+83,04538-133,Avenida. Brg. Faria Lima,4540,,Itaim Bibi,São Paulo,SP,-23.595457,-46.679966
+84,04120-050,Rua Domingos de Morais,2187,,Moema,São Paulo,SP,-23.595483,-46.636218
+85,04122-000,Rua Santa Cruz,722,,Vila Mariana,São Paulo,SP,-23.597703,-46.629607
+87,04523-001,Avenida. Macuco,579,,Moema,São Paulo,SP,-23.604465,-46.665315
+88,04794-000,Avenida. das Nações Unidas,14401,,Chácara Santo Antônio,São Paulo,SP,-23.623532,-46.704023
+97,84130-000,BR-376,548,,Colônia Witmarsum,Palmeira,PR,-25.415088,-49.775521
+110,61608-017,Rua. Dra. Jaqueline,503,,Lot Praia De Tabuba,Caucaia,CE,-3.720694,-38.631841
+111,99020-090,Rua Bento Gonçalves,168,,Centro,Passo Fundo,RS,-28.249725,-52.413254
+113,91240-470,Irmã Teresilda Steffen,506,,Rubem Berta,Porto Alegre,RS,-30.025945,-51.114791
+117,59015-450,Avenida. Nevaldo Rocha,3775,,Riachuelo,Natal,RN,-5.811311,-35.206389
+118,65940-000,BR-226,145,,Bairro Canoeiro,Grajaú,MA,-5.825507,-46.159012
+124,91330-000,Avenida Dr. Nilo Peçanha,2061,,Três Figueiras,Porto Alegre,RS,-30.027944,-51.171755
+125,77600-000,Avenida. Bernardo Sayão,484,,Centro,Paraíso do Tocantins,TO,-10.177774,-48.882704
+128,66095-050,"Posto Amazônia Nossa, Avenida Perimetral, Travessa. Barão do Triunfo, n°",2222,,Marco,Belém,PA,-1.442776,-48.447327
+129,68675-000,"Rancho Prime, Avenida. Bernardo Sayão",54,,Centro,Mãe do Rio,PA,-2.042898,-47.548823
+130,77600-000,"Posto Serra Dourada, Avenida. Bernardo Sayão",484,,Centro,Paraíso do Tocantins,TO,-10.177845,-48.882465
+131,77700-000,"Hotel Soledade, Avenida. Bernardo Sayão",3207,,St. Aeroporto,Guaraí,TO,-8.847258,-48.509932
+134,76550-000,"Posto Eldorado, Rua.",7,,Setor Planalto,Porangatu,GO,-13.441721,-49.133232
+137,98700-000,Rua. Lulú Ilgenfritz,507,,"São Geraldo, Ijuí",Ijui,RS,-28.388356,-53.929913
+146,59112-000,Maranguape,65,,Potengi,Natal,RN,-5.762612,-35.253159
+149,04246-002,Rodovia Ancheita,1954,,Sacoma,São Paulo,SP,-23.618949,-46.602131
+153,60810-018,Rua Alberto Feitosa Lima,328,,Guararapes,Fortaleza,CE,-3.758038,-38.484998
+154,60150-165,Avenida. Santos Dumont,3131,,Aldeota,Fortaleza,CE,-3.736286,-38.496911
+160,89201-215,Max Colin,1701,,América,Joinville,SC,-26.294601,-48.859373
+168,25586-140,Rodovia Presidente Dutra,1997,,Pavuna,São João de Meriti,RJ,-22.802171,-43.351093
+170,09830-180,Rua. Heinrich Nordoff,61,,Rio Grande,São Bernardo do Campo,SP,-23.777806,-46.529099
+183,02701-000,Avenida Otaviano Alves De Lima,1824,,Limao,São Paulo,SP,-23.512732,-46.675228
+184,05455-001,Avenida. São Gualter,918,,Pinheiros,São Paulo,SP,-23.543405,-46.711494
+185,95560-000,BR-101,3701,,Rua. Belvedere,Torres,RS,-29.331368,-49.785145
+186,97015-450,Rua. José Bonifácio,2577,,Centro,Santa Maria,RS,-29.691468,-53.805612
+187,89239-000,Rua. Quinze de Outubro,365,,Rio Bonito,Joinville,SC,-26.184866,-48.910072
+191,13215-276,Avenida. Antônio Frederico Ozanan,6000,,Vila Rio Branco,Jundiaí,SP,-23.170261,-46.892392

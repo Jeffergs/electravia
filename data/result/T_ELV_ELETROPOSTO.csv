@@ -1,0 +1,72 @@
+﻿id_eletroposto,id_endereco,nm_eletroposto,metodo_desbloqueio,taxa_ociosidade,tolerancia_ociosidade,url_fonte
+460534,1,ZAP CHARGE SERRA PARK,RFID,1.57,3,https://www.eletrospostosbrasil.com.br/eletroposto/rio-quente-zap-charge-serra-park-ocm460534
+460419,5,Porteira Picanharia,RFID,6.45,5,https://www.eletrospostosbrasil.com.br/eletroposto/manaus-porteira-picanharia-ocm460419
+460357,8,Super Adega Gama,APLICATIVO,1.75,4,https://www.eletrospostosbrasil.com.br/eletroposto/brasilia-super-adega-gama-ocm460357
+460225,10,Campos Energia,APLICATIVO,1.39,4,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-campos-energia-ocm460225
+460044,15,Posto Gasauto Noide,APLICATIVO,6.47,2,https://www.eletrospostosbrasil.com.br/eletroposto/feira-de-santana-posto-gasauto-noide-ocm460044
+459998,18,Posto Milão - COULOMB Energia,RFID,5.28,1,https://www.eletrospostosbrasil.com.br/eletroposto/chapeco-posto-milao-coulomb-energia-ocm459998
+459993,21,Creluz Eletroposto Frederico Westphalen,APLICATIVO,4.52,2,https://www.eletrospostosbrasil.com.br/eletroposto/frederico-westphalen-creluz-eletroposto-frederico-westphalen-ocm459993
+459860,24,Eletroposto 80kw Empório Dom Olivio Jundiaí,RFID,5.52,5,https://www.eletrospostosbrasil.com.br/eletroposto/jundiai-eletroposto-80kw-emporio-dom-olivio-jundiai-ocm459860
+459310,29,Tcharge - Parque Parahyba 3,RFID,2.78,2,https://www.eletrospostosbrasil.com.br/eletroposto/joao-pessoa-tcharge-parque-parahyba-3-ocm459310
+459259,33,Posto Z+Z T-63 FastCharger,APLICATIVO,3.21,4,https://www.eletrospostosbrasil.com.br/eletroposto/goiania-posto-z-z-t-63-fastcharger-ocm459259
+459134,35,Hotel Ibis - Betim,APLICATIVO,6.93,3,https://www.eletrospostosbrasil.com.br/eletroposto/betim-hotel-ibis-betim-ocm459134
+459133,36,Cond. Caesar Business,PLUG_AND_CHARGE,8.06,1,https://www.eletrospostosbrasil.com.br/eletroposto/belo-horizonte-cond-caesar-business-ocm459133
+459132,37,Petrobras - Auto Posto Escola Vitória,APLICATIVO,6.36,5,https://www.eletrospostosbrasil.com.br/eletroposto/vitoria-petrobras-auto-posto-escola-vitoria-ocm459132
+459124,41,Supermarket - Macaé,PLUG_AND_CHARGE,5.62,5,https://www.eletrospostosbrasil.com.br/eletroposto/macae-supermarket-macae-ocm459124
+459115,45,Eletroposto Brasil,APLICATIVO,6.34,2,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-eletroposto-brasil-ocm459115
+459114,46,Petrobras - Posto São Cristóvão,QR_CODE,9.94,5,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-petrobras-posto-sao-cristovao-ocm459114
+459112,48,NetPark - Ventura Towers,RFID,1.26,2,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-netpark-ventura-towers-ocm459112
+459111,49,Petrobras - Posto Bracarense,QR_CODE,3.17,4,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-petrobras-posto-bracarense-ocm459111
+459110,50,Petrobras - Posto Guarani,RFID,8.92,5,https://www.eletrospostosbrasil.com.br/eletroposto/campinas-petrobras-posto-guarani-ocm459110
+459108,52,NetPark - Manchete,QR_CODE,9.01,2,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-netpark-manchete-ocm459108
+459107,53,Marina Itacuruçá,PLUG_AND_CHARGE,4.91,2,https://www.eletrospostosbrasil.com.br/eletroposto/mangaratiba-marina-itacuruca-ocm459107
+459105,54,RIOSUL Shopping Center,QR_CODE,7.44,5,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-riosul-shopping-center-ocm459105
+459104,55,Cond. Pulse Offices,RFID,7.86,5,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-cond-pulse-offices-ocm459104
+459103,56,Universe Empresarial,APLICATIVO,8.78,3,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-universe-empresarial-ocm459103
+459101,57,Cond. Península Way Office,RFID,8.71,4,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-cond-peninsula-way-office-ocm459101
+459099,58,Casa Shopping,APLICATIVO,2.45,4,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-casa-shopping-ocm459099
+459098,59,Carrefour Barra,QR_CODE,1.57,2,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-carrefour-barra-ocm459098
+459095,60,Royal 4x4 Concept,QR_CODE,1.1,3,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-royal-4x4-concept-ocm459095
+459093,61,Shopping Car,RFID,3.2,1,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-shopping-car-ocm459093
+459091,62,WeWork - Helios Seelinger 155,RFID,8.82,5,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-wework-helios-seelinger-155-ocm459091
+459089,63,Dannemann Siemsen,RFID,8.12,2,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-dannemann-siemsen-ocm459089
+459088,64,Petrobras - Posto Quebramar,RFID,8.79,4,https://www.eletrospostosbrasil.com.br/eletroposto/rio-de-janeiro-petrobras-posto-quebramar-ocm459088
+459081,70,Cond. GoodStorage - Park Vila Anastácio,APLICATIVO,6.41,3,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-cond-goodstorage-park-vila-anastacio-ocm459081
+459078,72,Cond. GoodStorage - Park VILA Leopoldina,QR_CODE,2.35,1,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-cond-goodstorage-park-vila-leopoldina-ocm459078
+459077,73,HOUSI - Turiassu,PLUG_AND_CHARGE,1.03,4,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-housi-turiassu-ocm459077
+459076,74,Hotel Novotel Sorocaba,PLUG_AND_CHARGE,7.6,1,https://www.eletrospostosbrasil.com.br/eletroposto/sorocaba-hotel-novotel-sorocaba-ocm459076
+459072,78,HOUSI - Bela Cintra,QR_CODE,6.52,2,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-housi-bela-cintra-ocm459072
+459070,80,Hotel Novotel SP Jardins,QR_CODE,7.72,3,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-hotel-novotel-sp-jardins-ocm459070
+459068,82,NetPark - HL Faria Lima,PLUG_AND_CHARGE,2.87,4,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-netpark-hl-faria-lima-ocm459068
+459067,83,HOUSI - VN Faria Lima,RFID,4.25,2,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-housi-vn-faria-lima-ocm459067
+459066,84,Estacionamento EZ Mark,APLICATIVO,4.3,3,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-estacionamento-ez-mark-ocm459066
+459065,85,Estacionamento Gallery Offices,PLUG_AND_CHARGE,1.55,1,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-estacionamento-gallery-offices-ocm459065
+459063,87,Hotel Mercure SP Ibirapuera Privilege,RFID,3.48,1,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-hotel-mercure-sp-ibirapuera-privilege-ocm459063
+459062,88,NetPark - Parque da Cidade,APLICATIVO,9.54,4,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-netpark-parque-da-cidade-ocm459062
+312771,97,Letts Road - 9GCHARGE,RFID,1.33,2,https://www.eletrospostosbrasil.com.br/eletroposto/palmeira-letts-road-9gcharge-ocm312771
+311952,110,BR Super Carga - Maori Beach,RFID,3.1,2,https://www.eletrospostosbrasil.com.br/eletroposto/caucaia-br-super-carga-maori-beach-ocm311952
+311792,111,Carregador,RFID,9.43,3,https://www.eletrospostosbrasil.com.br/eletroposto/passo-fundo-carregador-ocm311792
+311701,113,Centro Sul,PLUG_AND_CHARGE,7.58,1,https://www.eletrospostosbrasil.com.br/eletroposto/porto-alegre-centro-sul-ocm311701
+311219,117,BR Super Carga - Midway Mall (G6) - 160kW - Natal,APLICATIVO,3.03,4,https://www.eletrospostosbrasil.com.br/eletroposto/natal-br-super-carga-midway-mall-g6-160kw-natal-ocm311219
+309141,118,Amazônia Eletrovias - Grajaú Posto Canoeiro,QR_CODE,1.3,2,https://www.eletrospostosbrasil.com.br/eletroposto/grajau-amazonia-eletrovias-grajau-posto-canoeiro-ocm309141
+308687,124,Casco Motors - Eletroposto Zeta Uno,APLICATIVO,7.54,3,https://www.eletrospostosbrasil.com.br/eletroposto/porto-alegre-casco-motors-eletroposto-zeta-uno-ocm308687
+308531,125,Amazônia Eletrovias - Posto Serra Dourada,RFID,8.72,3,https://www.eletrospostosbrasil.com.br/eletroposto/paraiso-do-tocantins-amazonia-eletrovias-posto-serra-dourada-ocm308531
+308522,128,Amazônia Eletrovias - Belém Posto Amazônia Nossa,PLUG_AND_CHARGE,3.28,5,https://www.eletrospostosbrasil.com.br/eletroposto/belem-amazonia-eletrovias-belem-posto-amazonia-nossa-ocm308522
+308521,129,Amazônia Eletrovias - Mãe do Rio Rancho Prime,PLUG_AND_CHARGE,2.25,5,https://www.eletrospostosbrasil.com.br/eletroposto/mae-do-rio-amazonia-eletrovias-mae-do-rio-rancho-prime-ocm308521
+308519,130,Amazônia Eletrovias - Paraíso do Tocantins Posto Serra Dourada,APLICATIVO,4.04,2,https://www.eletrospostosbrasil.com.br/eletroposto/paraiso-do-tocantins-amazonia-eletrovias-paraiso-do-tocantins-posto-s-ocm308519
+308518,131,Amazônia Eletrovias - Guaraí Hotel Soledade,RFID,3.51,4,https://www.eletrospostosbrasil.com.br/eletroposto/guarai-amazonia-eletrovias-guarai-hotel-soledade-ocm308518
+308463,134,Amazônia Eletrovias - Porangatu Posto Eldorado,QR_CODE,2.18,3,https://www.eletrospostosbrasil.com.br/eletroposto/porangatu-amazonia-eletrovias-porangatu-posto-eldorado-ocm308463
+307966,137,Unijui,APLICATIVO,3.32,2,https://www.eletrospostosbrasil.com.br/eletroposto/ijui-unijui-ocm307966
+306684,146,VAPT Natal | Sacolão Maranguape,RFID,7.86,2,https://www.eletrospostosbrasil.com.br/eletroposto/natal-vapt-natal-sacolao-maranguape-ocm306684
+306486,149,Eletroposto Kinsol - Alicante,PLUG_AND_CHARGE,1.85,3,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-eletroposto-kinsol-alicante-ocm306486
+306063,153,DCC Energy - Dragon Force,PLUG_AND_CHARGE,6.32,3,https://www.eletrospostosbrasil.com.br/eletroposto/fortaleza-dcc-energy-dragon-force-ocm306063
+306062,154,Eletroposto - DCC Energy,RFID,5.53,3,https://www.eletrospostosbrasil.com.br/eletroposto/fortaleza-eletroposto-dcc-energy-ocm306062
+303432,160,Metronorte,QR_CODE,4.8,2,https://www.eletrospostosbrasil.com.br/eletroposto/joinville-metronorte-ocm303432
+301069,168,Posto Galapagos - RJ,QR_CODE,8.47,4,https://www.eletrospostosbrasil.com.br/eletroposto/sao-joao-de-meriti-posto-galapagos-rj-ocm301069
+300185,170,Hub de Recarga Go Electric - Riacho Grande,QR_CODE,1.21,4,https://www.eletrospostosbrasil.com.br/eletroposto/sao-bernardo-do-campo-hub-de-recarga-go-electric-riacho-grande-ocm300185
+280028,183,Shell Recharge - Zarp Limão (Carrefour),PLUG_AND_CHARGE,1.8,4,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-shell-recharge-zarp-limao-carrefour-ocm280028
+280026,184,Shell Recharge - Posto Shell São Gualter,QR_CODE,3.53,2,https://www.eletrospostosbrasil.com.br/eletroposto/sao-paulo-shell-recharge-posto-shell-sao-gualter-ocm280026
+279840,185,Posto BR - TERRA NOVA - Torres - RS,PLUG_AND_CHARGE,4.44,4,https://www.eletrospostosbrasil.com.br/eletroposto/torres-posto-br-terra-nova-torres-rs-ocm279840
+279790,186,Praça Dr. Astrogildo de Azevedo- Projeto P&D Aneel-Copel,RFID,1.09,5,https://www.eletrospostosbrasil.com.br/eletroposto/santa-maria-praca-dr-astrogildo-de-azevedo-projeto-p-d-aneel-ocm279790
+279634,187,Posto Rudnick,RFID,2.24,1,https://www.eletrospostosbrasil.com.br/eletroposto/joinville-posto-rudnick-ocm279634
+267260,191,Maxi Shopping Jundiai,PLUG_AND_CHARGE,9.97,5,https://www.eletrospostosbrasil.com.br/eletroposto/jundiai-maxi-shopping-jundiai-ocm267260

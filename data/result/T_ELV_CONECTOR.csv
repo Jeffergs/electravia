@@ -1,0 +1,5 @@
+﻿id_conector,tipo_corrente,padrao_conector
+1,DC,CCS2
+2,AC,TYPE_2
+3,DC,CHADEMO
+4,DC,GB_T

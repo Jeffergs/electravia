@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+logs/*.log
+data/raw/*
+data/processed/*
+data/reference/malha_ibge_2025/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/reference/malha_ibge_2025/.gitkeep
