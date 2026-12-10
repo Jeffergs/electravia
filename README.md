@@ -133,6 +133,8 @@ A imagem abaixo apresenta a modelagem física completa do projeto.
 
 ![Modelagem Física do ElectraVia](docs/modelagem-fisica/modelagem-fisica.png)
 
+Para melhor visualização da modelagem no navegador clique com o direto no mouse em cima dela e selecione a opção "abrir imagem em uma nova guia".
+
 Os arquivos originais do projeto, incluindo a estrutura editável do Oracle SQL Developer Data Modeler, estão disponíveis em `docs/modelagem-fisica/projeto-data-modeler/`.
 
 ### Scripts SQL
