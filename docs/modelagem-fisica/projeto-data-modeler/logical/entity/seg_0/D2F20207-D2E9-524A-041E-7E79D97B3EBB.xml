@@ -1,0 +1,107 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D2F20207-D2E9-524A-041E-7E79D97B3EBB" name="T ELV ELETROPOSTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-21 13:52:41 UTC</createdTime>
+<comment><![CDATA[Representa uma estação de recarga de veículos elétricos e suas características operacionais.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id eletroposto" id="BBBA7208-EAC9-4D4A-0DEE-F694FCDCE601">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:45:09 UTC</createdTime>
+<comment><![CDATA[Identificador único do eletroposto. ]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id endereco" id="3AD2D308-4606-BFAA-2869-FBFAC8EA718D">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 21:57:55 UTC</createdTime>
+<comment><![CDATA[Identificador único do endereço.]]></comment>
+<generatorID>ABB3DD64-90A8-9452-B8D3-856357CB007F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>44CCD6B1-5350-94A0-D4F3-5F832BA63003</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nm eletroposto" id="8EA31899-B929-8329-9F99-01AF14C1BD91">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:45:17 UTC</createdTime>
+<comment><![CDATA[Nome ou identificação do eletroposto.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="metodo desbloqueio" id="D817D13E-8BE8-B460-1116-B60C1E98728C">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:50:57 UTC</createdTime>
+<comment><![CDATA[Método utilizado para desbloquear o carregador do eletroposto. Opções:
+APLICATIVO, RFID, QR_CODE, PLUG_AND_CHARGE]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="horario_funcionamento" id="180689BE-64CD-7350-47FD-02929772E06B">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:51:24 UTC</createdTime>
+<comment><![CDATA[Horário de funcionamento do eletroposto. Varchar 5 para aderir a este formato: HH:MM]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="44861C98-F4A8-7ED5-9ACE-040A17F144EF" name="T_ELV_ELETROPOSTO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:45:16 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>BBBA7208-EAC9-4D4A-0DEE-F694FCDCE601</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

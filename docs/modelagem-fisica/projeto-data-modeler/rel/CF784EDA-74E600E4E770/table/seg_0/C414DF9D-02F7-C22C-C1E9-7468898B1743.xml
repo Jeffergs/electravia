@@ -1,0 +1,202 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C414DF9D-02F7-C22C-C1E9-7468898B1743" name="T_ELV_RECARGA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa uma sessão de carregamento realizada por um veículo em um carregador e conector específicos]]></commentInRDBMS>
+<generatorID>B4EE21F1-E428-B464-0D9A-86685D8755AB</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_recarga" id="7D4C8530-009A-3F88-F756-C716EE973FCC">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>9733533E-296A-37E6-A231-20BD52A27E60</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_veiculo" id="93FB09B8-574A-194E-215F-63D619CE309D">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>BA0C0E57-1485-4C32-A4E2-53059E42961C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="57331AED-8C98-F403-5DE8-E88DBF999C50" referredColumn="E393EF9C-7B49-7F7A-25BD-E241F170A472"/>
+</associations>
+</Column>
+<Column name="id_carregador" id="80ABDBB2-8C6E-DDAC-6E5E-3833131F850A">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>C2FED529-B793-B470-D903-94D77A6344AB</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F1A640E4-AF8A-885B-947F-A7FBDCB28A03" referredColumn="842B7668-AF81-099F-4E4D-7B4B16AB3720"/>
+</associations>
+</Column>
+<Column name="id_conector" id="40E4CB22-EB4C-6B97-B3F4-B219B482574B">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>B57EA559-75F9-F6C6-E525-767B92F0B859</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F1A640E4-AF8A-885B-947F-A7FBDCB28A03" referredColumn="3C5681CF-FA03-EAC3-62FA-1FA52F63B9BB"/>
+</associations>
+</Column>
+<Column name="inicio_recarga" id="B60D0485-D9F1-866A-72C9-D53AED7E245A">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Data e hora de início da sessão de recarga]]></commentInRDBMS>
+<generatorID>CC7CC498-8B88-ECCA-8BCE-5FA7F28C816F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fim_recarga" id="C70FC4EF-F0E0-8C9F-95A2-737F26F45E7B">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Data e hora de término da sessão de recarga]]></commentInRDBMS>
+<generatorID>FC0A42EB-3373-2E5E-BC85-05A672D5CA95</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="energia_consumida_kwh" id="1EFE7874-5ED7-ABBF-055C-3FD40C4084F6">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Quantidade de energia fornecida ao veículo durante a recarga, em quilowatt-hora (kWh)]]></commentInRDBMS>
+<generatorID>C83F201D-F4A5-B016-5681-1CBCBEAAF607</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="custo" id="7931800B-EF5B-0F2D-DAAA-599E56F99A79">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Valor monetário total cobrado pela sessão de recarga]]></commentInRDBMS>
+<generatorID>B0A144A3-E6E9-9A3B-2078-EAF41D3A5B43</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="st_recarga" id="D8F4F0BC-8E9F-DFF3-7FA7-FF913A61940C">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Estado da sessão de recarga: AGENDADA, EM_ANDAMENTO, CONCLUIDA ou CANCELADA]]></commentInRDBMS>
+<generatorID>61C1A6AB-DAA9-8338-8F15-7C48213BB14C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="80680F35-3B7B-8B0B-CA95-6143B5D2D718" name="T_ELV_RECARGA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>9AE84B64-5191-B81F-B9F9-AD55B10149D2</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7D4C8530-009A-3F88-F756-C716EE973FCC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="43DDC7E2-FE5A-78D6-C7BB-A3A150D3B38E" name="FK_VEICULO_RECARGA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>689A4CE7-D5F8-99AA-070F-4B0B8CF09C5C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="93FB09B8-574A-194E-215F-63D619CE309D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2DFE62AF-2D6E-2835-B901-D63E0F7F15FD" name="FK_CARREGADOR_CONECTOR_RECARGA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>EA931E86-5DED-2CC6-6B3D-E78AF6BC7EB1</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="80ABDBB2-8C6E-DDAC-6E5E-3833131F850A"/>
+<colUsage columnID="40E4CB22-EB4C-6B97-B3F4-B219B482574B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_RECARGA_FIM_RECARGA" directorySegmentName="seg_1" id="FA029B4B-5E2C-57D8-3838-C0D08A9FA3C6">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 12:30:20 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[fim_recarga IS NULL OR fim_recarga > inicio_recarga]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_RECARGA_ENERG_CONSUMIDA_KWH" directorySegmentName="seg_1" id="AE83A5D6-C2B4-50AC-73A4-A010A8A890F6">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 12:30:20 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[energia_consumida_kwh >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_RECARGA_CUSTO" directorySegmentName="seg_1" id="2AD42A06-D756-1A86-F17B-B8192BC2DC0F">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 12:30:20 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[custo >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_RECARGA_ST_RECARGA" directorySegmentName="seg_1" id="141F5728-9418-198F-FD8A-B292A53A4D8B">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 12:30:20 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[st_recarga IN ('AGENDADA','EM_ANDAMENTO','CONCLUIDA','CANCELADA')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

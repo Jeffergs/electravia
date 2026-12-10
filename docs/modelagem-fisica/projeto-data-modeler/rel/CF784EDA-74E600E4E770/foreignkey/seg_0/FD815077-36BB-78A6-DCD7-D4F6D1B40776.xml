@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="FD815077-36BB-78A6-DCD7-D4F6D1B40776" containerWithKeyObject="D70095CD-03A7-D538-FA80-1E36CFB087EA" localFKIndex="1CEA7426-5BDB-B74C-179D-68884F31777B" name="FK_CARTEIRA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>65E1DD55-834C-A455-897D-E697F70DA27F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<referredTableLongName>T_ELV_CARTEIRA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>181C1702-808E-0799-3D79-7211FCDCB208</referredTableID>
+<keyObject>923DCA66-6B2C-357A-070E-2F6D28F22E13</keyObject>
+<referredKeyID>923DCA66-6B2C-357A-070E-2F6D28F22E13</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_meio_pagamento</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,51 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F9BBBF0A-04FE-4D91-AE4D-A6B49946A451" name="T ELV MOTORISTA">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-21 13:53:50 UTC</createdTime>
+<comment><![CDATA[Representa o motorista cadastrado na plataforma. Ele é responsável por utilizar veículos, realizar reservas, efetuar recargas, gerenciar seus endereços e meios de pagamento.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>8055EECF-22E0-CEC1-3A5C-DACDFBFCF1E0</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id usuario" id="2BE81AAD-1719-AB0C-D15B-FF8C901FB39B">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 23:17:16 UTC</createdTime>
+<generatorID>F1D0C62B-0F34-1409-4B44-A45E2B71CE6B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>18E38089-7875-32E7-240F-96DAF9597C9F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D4CDF2B9-9B50-C239-F079-040B7C6FF55D" name="T_ELV_MOTORISTA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-21 14:08:29 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2BE81AAD-1719-AB0C-D15B-FF8C901FB39B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

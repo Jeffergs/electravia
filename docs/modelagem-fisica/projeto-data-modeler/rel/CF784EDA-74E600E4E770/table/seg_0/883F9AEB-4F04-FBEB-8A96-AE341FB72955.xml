@@ -1,0 +1,200 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="883F9AEB-4F04-FBEB-8A96-AE341FB72955" name="T_ELV_VEICULO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa um veículo elétrico cadastrado pelo motorista e suas características relevantes para autonomia e carregamento]]></commentInRDBMS>
+<generatorID>19D8ACD1-BFF2-3B8B-BC9E-0788C6347B16</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_veiculo" id="E393EF9C-7B49-7F7A-25BD-E241F170A472">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<comment><![CDATA[Identificador único do veículo.]]></comment>
+<generatorID>A7535819-C83D-D997-DB90-3A9110D97117</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_usuario" id="4BF883B3-0BCF-A77E-0E16-1EE1D0C9B406">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>3F360B4B-E266-1D60-396F-F602705C6BDC</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="039D1A8D-BDBB-7E7F-228A-B8E306B09CCE" referredColumn="F5873E39-A44E-DE93-839E-97064405F848"/>
+</associations>
+</Column>
+<Column name="marca" id="3FDA394A-6408-A0A9-1DE0-A041DD67E2E9">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Marca do veículo]]></commentInRDBMS>
+<generatorID>02561531-5B4B-2F2E-04C8-0F954AEAFA1C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="modelo" id="FE53B277-D1CB-DC7C-7A96-402D9DF8C49D">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Modelo comercial do veículo]]></commentInRDBMS>
+<generatorID>8F596ADD-1F1E-4E98-BAC5-6A37DCFC5C7B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="versao" id="EB7E743A-3D32-6195-7D93-438B9EFDBEA0">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Versão ou configuração específica do modelo do veículo]]></commentInRDBMS>
+<generatorID>C8C87BAC-F263-C909-5582-102FE5431F6F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_veiculo" id="FAA74993-513A-8BDB-FC5E-8FCBC5D90E20">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Tipo de veículo elétrico: CARRO, MOTO, SCOOTER, ONIBUS, PATINETE, CAMINHAO ou BICICLETA]]></commentInRDBMS>
+<generatorID>A6126290-CA46-2878-25A5-3D77F4673770</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="capacidade_bateria_kwh" id="B3A4E393-5FE8-8ACE-768B-8EE0AEE4226A">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Capacidade nominal da bateria do veículo, em quilowatt-hora (kWh)]]></commentInRDBMS>
+<generatorID>D8FD6EED-45D1-3F76-FBFD-B4D5CE9B11C8</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,4,1</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="autonomia_km" id="EA1BF894-FEBB-9954-0C90-0DDEA4723041">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Distância estimada que o veículo pode percorrer com uma carga completa, em quilômetros]]></commentInRDBMS>
+<generatorID>734CD965-6DA9-9540-DC27-17538B144472</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="placa" id="9ECB2E88-14D1-73A5-B0FC-D665124DD338">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Placa de identificação do veículo]]></commentInRDBMS>
+<generatorID>C77DA802-1210-418E-CD3B-0461A31785C7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cor" id="AC88EBCC-8700-22AC-E967-89397531E84C">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cor predominante do veículo]]></commentInRDBMS>
+<generatorID>CBBA0FF5-F262-AA07-5EA4-9EB237EA4572</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D7556AEC-2222-FDB1-5ED0-A4D482368F99" name="T_ELV_VEICULO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>7A0D1572-B3E5-71C7-61C3-C6EB930CB80E</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E393EF9C-7B49-7F7A-25BD-E241F170A472"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F7DFF1CE-123D-B4BC-52AF-DA2765E71D19" name="FK_MOTORISTA_VEICULO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>7972F28C-FCF4-0B97-1744-730526000EE4</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4BF883B3-0BCF-A77E-0E16-1EE1D0C9B406"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_VEICULO_TIPO_VEICULO" directorySegmentName="seg_0" id="D528FFB1-976D-B2B3-F079-14E62575B12D">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-05 07:33:20 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[tipo_veiculo IN ('CARRO','MOTO','SCOOTER','ONIBUS','PATINETE','CAMINHAO','BICICLETA')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_VEICULO_CAP_BATERIA_KWH" directorySegmentName="seg_0" id="034BD891-8E06-ED50-1132-100F967D9749">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 16:27:08 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[capacidade_bateria_kwh > 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_VEICULO_AUTONOMIA_KM" directorySegmentName="seg_0" id="24FEB934-2A76-C167-BF0A-CEDE977442A5">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 16:28:30 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[autonomia_km > 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_VEICULO_PLACA" directorySegmentName="seg_0" id="17DED468-6A1B-AA32-5992-303BB42AFF2B">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 16:31:32 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[REGEXP_LIKE(placa,'^[A-Z]{3}[0-9][A-Z0-9][0-9]{2}$')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

@@ -1,0 +1,148 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D52D6CCC-32A2-B335-9AF0-36A6BDF1EF5E" name="T_ELV_ELETROPOSTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa uma estação de recarga de veículos elétricos e suas características operacionais]]></commentInRDBMS>
+<generatorID>D2F20207-D2E9-524A-041E-7E79D97B3EBB</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_eletroposto" id="F64EBBBF-0E90-FEF7-AFB1-DC4FCDED7C32">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>BBBA7208-EAC9-4D4A-0DEE-F694FCDCE601</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_endereco" id="37AE8802-9A75-6012-393C-5C0982808B61">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>3AD2D308-4606-BFAA-2869-FBFAC8EA718D</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2F658F6F-4EA1-1D31-1D8F-C7CA83967B58" referredColumn="CF225505-6A45-8A0D-C374-BAFFF5591A64"/>
+</associations>
+</Column>
+<Column name="nm_eletroposto" id="42B80AFA-D4BA-2B9E-1E5C-A1C8059CD827">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nome ou identificação do eletroposto]]></commentInRDBMS>
+<generatorID>8EA31899-B929-8329-9F99-01AF14C1BD91</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="metodo_desbloqueio" id="CF7D00E5-9EFE-3BFE-2DB4-43354023F15F">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Método utilizado para desbloquear o carregador do eletroposto. Opções:APLICATIVO, RFID, QR_CODE, PLUG_AND_CHARGE]]></commentInRDBMS>
+<generatorID>D817D13E-8BE8-B460-1116-B60C1E98728C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="taxa_ociosidade" id="132BAEB8-C99F-93D4-8131-F79471957F3B">
+<createdBy>Home</createdBy>
+<createdTime>2026-12-05 18:12:54 UTC</createdTime>
+<commentInRDBMS><![CDATA[Valor cobrado por minuto após ultrapassar o período de tolerância de ociosidade]]></commentInRDBMS>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tolerancia_ociosidade" id="3C55603A-C426-84EE-BE51-2E1276DEC1CF">
+<createdBy>Home</createdBy>
+<createdTime>2026-12-05 18:12:54 UTC</createdTime>
+<commentInRDBMS><![CDATA[Período de tolerância, em minutos, antes do início da cobrança de ociosidade]]></commentInRDBMS>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C5F6ABD3-BF71-9E77-BB76-DC557AABF9D9" name="T_ELV_ELETROPOSTO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>44861C98-F4A8-7ED5-9ACE-040A17F144EF</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F64EBBBF-0E90-FEF7-AFB1-DC4FCDED7C32"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="93344046-F79A-8933-3CAB-3808CD659FA3" name="T_ELV_ELETROPOSTO_IDX">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>ABB3DD64-90A8-9452-B8D3-856357CB007F</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="37AE8802-9A75-6012-393C-5C0982808B61"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="61EB4689-5CFC-C0AD-E736-6D3E3C882BAA" name="FK_ENDERECO_ELETROPOSTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>ABB3DD64-90A8-9452-B8D3-856357CB007F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="37AE8802-9A75-6012-393C-5C0982808B61"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_ELETROPOSTO_MET_DESBLOQUEIO" directorySegmentName="seg_0" id="A0D441AD-7EB6-607E-2740-1E78D2D20872">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 08:43:49 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[metodo_desbloqueio IN ('APLICATIVO','RFID','QR_CODE','PLUG_AND_CHARGE')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_CARREG_TAXA_OCIOSIDADE" directorySegmentName="seg_1" id="5B3E953B-7ADE-0450-D00A-EE7C663EDABB">
+<createdBy>Home</createdBy>
+<createdTime>2026-12-05 18:17:18 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[taxa_ociosidade BETWEEN 1 AND 10]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_CARREG_TOLERA_OCIOSIDADE" directorySegmentName="seg_1" id="150FDBE5-0567-94BA-8B13-65F0F9CD685C">
+<createdBy>Home</createdBy>
+<createdTime>2026-12-05 18:17:18 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[tolerancia_ociosidade BETWEEN 1 AND 5]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

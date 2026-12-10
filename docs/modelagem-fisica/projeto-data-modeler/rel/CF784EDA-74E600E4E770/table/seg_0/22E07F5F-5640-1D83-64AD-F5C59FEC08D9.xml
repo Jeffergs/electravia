@@ -1,0 +1,192 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="22E07F5F-5640-1D83-64AD-F5C59FEC08D9" name="T_ELV_USUARIO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>8055EECF-22E0-CEC1-3A5C-DACDFBFCF1E0</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_usuario" id="FC32C180-35F7-0971-1B41-E8EBB00ED106">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>18E38089-7875-32E7-240F-96DAF9597C9F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ativo" id="EFBBC050-C3D7-7BC2-FBF7-A15D4B9504A1">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-08 22:25:30 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nm_usuario" id="383B2DE4-7F15-86EF-EF0E-19F974F6861C">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>4D14A3BB-1872-92D3-2770-AAC63E4E6FBB</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>33</dataTypeSize>
+<ownDataTypeParameters>33,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="C3282C62-541B-991C-48FC-F1924D59CF49">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>E8215F4C-B420-6A79-298D-5D06C54960DE</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>254</dataTypeSize>
+<ownDataTypeParameters>254,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="senha" id="897AAC00-ACA8-D3CE-CC98-00B0FCB0B266">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[255 é o padrão da indústria para armazenar hash de senha]]></commentInRDBMS>
+<generatorID>B818E274-7BDE-4453-8A04-B1BC37D2E144</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefone" id="5FB71EBE-C889-4DB4-0AFA-406CD2FD6DCD">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[telefone com DDD]]></commentInRDBMS>
+<generatorID>03151683-F5D3-EBC2-AFE1-83D7BEBEF571</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11</dataTypeSize>
+<ownDataTypeParameters>11,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_cadastro" id="573E741F-1FAD-1634-90DE-A06518ACC471">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>8BE65CB8-1D68-C0AE-DE9B-C70EF24A97BC</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_atualizacao" id="54FD2D85-8F32-0971-3E9D-796F2C3E0D86">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>C2327B3C-DA32-5154-B32E-9A747AB7DDC6</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="foto" id="628C4D4A-F4CE-AB09-974B-49D6791DD1AC">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>BA99C165-E16F-9A23-B627-8C1A93C0994C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT029</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cpf" id="B16F847E-991B-7081-FEDE-68250ED99232">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>CBD4764B-585B-0324-2534-2FFB75066CC9</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11</dataTypeSize>
+<ownDataTypeParameters>11,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8F1AFA23-EBB6-0A4D-2B7C-0EFE5E1F7C63" name="T_ELV_USUARIO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>A296CF15-8DC3-4D93-514D-0E2981437BB8</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FC32C180-35F7-0971-1B41-E8EBB00ED106"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6AAD8CFB-7E6A-C585-34F0-E7D94308EBED" name="USUARIO_UN_EMAIL">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-07 15:28:17 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C3282C62-541B-991C-48FC-F1924D59CF49"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="21262555-D2E3-1FA3-9E7E-2DC371758166" name="USUARIO_UN_CPF">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-07 15:28:17 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B16F847E-991B-7081-FEDE-68250ED99232"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_USUARIO_EMAIL" directorySegmentName="seg_0" id="C91BB7C6-B174-6DCA-337D-B463228C2145">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:24:12 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[REGEXP_LIKE(email, '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_USUARIO_TELEFONE" directorySegmentName="seg_0" id="23A8C6AF-CA83-EB82-2AE7-81337C39B1A3">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:26:54 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[REGEXP_LIKE(telefone, '^[0-9]{10,11}$')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_USUARIO_CPF" directorySegmentName="seg_0" id="41153F37-8599-B2D3-FDF0-A89B99D9E55B">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:27:45 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[REGEXP_LIKE(cpf, '^[0-9]{11}$')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_USUARIO_ATIVO" directorySegmentName="seg_0" id="854CF79C-F8CD-BC50-A928-9116B9189D5B">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-08 22:25:30 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[ativo IN ('SIM','NAO')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

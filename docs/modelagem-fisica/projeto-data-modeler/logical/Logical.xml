@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="B5F8433A-A517-BDE9-C5F9-2F92ACD951F4" mainViewID="84EDD199-6F4F-9764-335B-B884CF1593C5">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-21 13:45:02 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

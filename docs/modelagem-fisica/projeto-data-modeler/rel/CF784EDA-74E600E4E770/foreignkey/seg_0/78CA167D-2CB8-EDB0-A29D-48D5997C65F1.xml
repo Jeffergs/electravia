@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="78CA167D-2CB8-EDB0-A29D-48D5997C65F1" containerWithKeyObject="2685A592-D256-D267-13F9-E79F627A0854" localFKIndex="78FA464F-0E7E-E5D4-E60B-FCE0E9FF8984" name="FK_PAGAMENTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>6C657111-7755-9232-BD1C-7EC175CF4C4A</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<referredTableLongName>T_ELV_PAGAMENTO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B7CD0520-11CB-33FA-1DE0-64979492297E</referredTableID>
+<keyObject>64532992-B656-7B34-3C5F-F9D68A026352</keyObject>
+<referredKeyID>64532992-B656-7B34-3C5F-F9D68A026352</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_pagamento</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

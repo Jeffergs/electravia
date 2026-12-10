@@ -1,0 +1,129 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="BF9B2781-774A-CA99-F111-7BCA8129E288" name="T ELV CARREGADOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-21 13:54:10 UTC</createdTime>
+<comment><![CDATA[Representa um equipamento de recarga pertencente a um eletroposto, incluindo suas características técnicas, estado operacional e tarifas.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id carregador" id="161261DA-70A7-77E4-0C79-90E6A2631A30">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:59:40 UTC</createdTime>
+<comment><![CDATA[Identificador único do carregador.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id eletroposto" id="6AF179C9-3321-CEA3-363A-4D0604052B28">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-02 13:44:38 UTC</createdTime>
+<comment><![CDATA[Identificador único do eletroposto.]]></comment>
+<generatorID>2CB092EF-7F23-4200-6921-C9D3DF8D1D15</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>BBBA7208-EAC9-4D4A-0DEE-F694FCDCE601</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="potencia kw" id="6784A2E9-22DD-C52F-86DF-3FC94975653C">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:47:20 UTC</createdTime>
+<comment><![CDATA[Potência nominal de carregamento do equipamento, em quilowatts (kW).]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,4,1</ownDataTypeParameters>
+</Attribute>
+<Attribute name="st carregador" id="327F8121-113E-55EC-DDF1-089A5BB00A46">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:47:44 UTC</createdTime>
+<comment><![CDATA[Estado operacional do carregador:
+DISPONIVEL,
+OCUPADO,
+RESERVADO ou 
+EM_MANUTENÇÃO.
+
+]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>13</dataTypeSize>
+<ownDataTypeParameters>13,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="taxa ociosidade" id="EB8199B0-35E5-4732-23A1-AC92C8E0C687">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:48:46 UTC</createdTime>
+<comment><![CDATA[Valor cobrado por minuto após ultrapassar o período de tolerância de ociosidade.
+]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tolerancia ociosidade" id="177ED4D5-8741-DF00-D5B2-7E5D7BBE04C7">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:49:22 UTC</createdTime>
+<comment><![CDATA[Período de tolerância, em minutos, antes do início da cobrança de ociosidade.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FB70083F-C4D3-CF5E-6DD8-3C7D9C8F8904" name="T_ELV_CARREGADOR_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:47:08 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>161261DA-70A7-77E4-0C79-90E6A2631A30</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

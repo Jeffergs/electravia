@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B9F74572-D301-606E-5FAC-DC28077D796C" containerWithKeyObject="4D6D4BE6-B829-5C0A-D642-534192A993E1" localFKIndex="9CA9FAE0-DDB7-F874-AFC5-EF2D76557BCE" name="FK_USUARIO_MOTORISTA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>F1D0C62B-0F34-1409-4B44-A45E2B71CE6B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<referredTableLongName>T_ELV_USUARIO</referredTableLongName>
+<arc>AFCB08D1-C352-CE56-440B-F380BFB21A15</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>22E07F5F-5640-1D83-64AD-F5C59FEC08D9</referredTableID>
+<keyObject>8F1AFA23-EBB6-0A4D-2B7C-0EFE5E1F7C63</keyObject>
+<referredKeyID>8F1AFA23-EBB6-0A4D-2B7C-0EFE5E1F7C63</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_usuario</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

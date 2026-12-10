@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A5FDC36C-6F4F-11DF-A27F-008894EB1C00" containerWithKeyObject="4B16A84F-94C3-67AA-BBC7-7B8FEEB7DA6F" localFKIndex="1A72BFBF-EACB-A34C-BDFF-71B9BCF084A3" name="FK_ELETROPOSTO_CARREGADOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>2CB092EF-7F23-4200-6921-C9D3DF8D1D15</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<referredTableLongName>T_ELV_ELETROPOSTO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D52D6CCC-32A2-B335-9AF0-36A6BDF1EF5E</referredTableID>
+<keyObject>C5F6ABD3-BF71-9E77-BB76-DC557AABF9D9</keyObject>
+<referredKeyID>C5F6ABD3-BF71-9E77-BB76-DC557AABF9D9</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_eletroposto</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

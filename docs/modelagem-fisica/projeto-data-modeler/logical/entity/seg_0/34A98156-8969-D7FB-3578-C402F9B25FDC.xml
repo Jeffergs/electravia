@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="34A98156-8969-D7FB-3578-C402F9B25FDC" name="T ELV ASSINATURA">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:13:57 UTC</createdTime>
+<comment><![CDATA[Representa a contratação de um plano de assinatura por um motorista e controla seu ciclo de vigência, renovação e cancelamento.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id assinatura" id="0019E6F5-29B7-2445-A113-997A901C2845">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:14:15 UTC</createdTime>
+<comment><![CDATA[Identificador único da assinatura.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id plano" id="EE8D57F5-43DC-241F-3C1E-DB9315A98E8E">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 19:19:12 UTC</createdTime>
+<comment><![CDATA[Identificador único do plano de assinatura.]]></comment>
+<generatorID>787901B6-EB83-CF78-FFAA-713DC23D6B82</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>21D1F6AF-307D-77EC-7669-19CCBB71C33C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id usuario" id="396AAA7B-E243-A36D-D68F-122B0F7162CF">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 23:17:53 UTC</createdTime>
+<generatorID>0A2F30F2-CADF-4325-5F0B-FA5D90D53802</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>2BE81AAD-1719-AB0C-D15B-FF8C901FB39B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt inicio" id="32BB1731-63A3-0A54-85CD-C7C6B713038A">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:14:44 UTC</createdTime>
+<comment><![CDATA[Data de início da vigência da assinatura.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt proxima renovacao" id="EB55FBDA-75E4-740F-BB46-F5241E094D2A">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:14:51 UTC</createdTime>
+<comment><![CDATA[Data prevista para a próxima renovação mensal da assinatura.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt cancelamento" id="EEF801A8-3D49-0846-9DE6-F7EF374B03E3">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:19:53 UTC</createdTime>
+<comment><![CDATA[Data em que o motorista solicitou o cancelamento da assinatura.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="st assinatura" id="641BFE78-F240-D19B-6C6E-2711A2D533D1">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:15:00 UTC</createdTime>
+<comment><![CDATA[Situação atual da assinatura:
+ATIVA: a  assinatura está vigente e será renovada automaticamente.
+CANCELAMENTO_AGENDADO: o  motorista solicitou o cancelamento, mas ainda está dentro do período já pago.
+CANCELADA: chegou a data em que a assinatura deveria ser renovada e ela não foi renovada.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>21</dataTypeSize>
+<ownDataTypeParameters>21,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D2633C18-9DB7-82EB-6EFE-C851359B4EA0" name="T_ELV_ASSINATURA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:14:26 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0019E6F5-29B7-2445-A113-997A901C2845</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

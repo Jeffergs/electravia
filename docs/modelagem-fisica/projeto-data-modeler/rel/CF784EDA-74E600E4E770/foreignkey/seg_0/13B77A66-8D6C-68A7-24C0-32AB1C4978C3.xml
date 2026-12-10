@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="13B77A66-8D6C-68A7-24C0-32AB1C4978C3" containerWithKeyObject="574C3A73-2264-4DE7-0D05-F310CEFD8CD1" localFKIndex="183B1117-0433-DBD4-6F30-6BF565101AFD" name="FK_PLANO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>787901B6-EB83-CF78-FFAA-713DC23D6B82</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<referredTableLongName>T_ELV_PLANO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>CE6DEB7D-46A2-488E-1E63-208D3C0C4E2F</referredTableID>
+<keyObject>37A3ADC5-7748-FE30-297B-0B945C643E13</keyObject>
+<referredKeyID>37A3ADC5-7748-FE30-297B-0B945C643E13</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_plano</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

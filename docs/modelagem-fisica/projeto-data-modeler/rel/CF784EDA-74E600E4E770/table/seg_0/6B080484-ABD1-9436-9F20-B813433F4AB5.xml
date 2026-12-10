@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6B080484-ABD1-9436-9F20-B813433F4AB5" name="T_ELV_MOTORISTA_ENDERECO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa a associação entre um motorista e seus endereços, permitindo identificar a finalidade de cada endereço]]></commentInRDBMS>
+<generatorID>1BB0D2A3-D071-7066-B5BA-C177A09A5DF4</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_endereco" id="62D24662-FE81-CC9A-C5BC-159B0CE30FDE">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<comment><![CDATA[Identificador único do endereço.]]></comment>
+<generatorID>18ACF210-FA5E-F120-E073-9406D1925365</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AC455F60-5AD0-CE8B-5FAB-B479639DF0F1" referredColumn="CF225505-6A45-8A0D-C374-BAFFF5591A64"/>
+</associations>
+</Column>
+<Column name="id_usuario" id="D80CF774-F859-D50A-ACC5-26C58AB2D87A">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>BC3FE15D-7CCF-8C32-0471-053CF81961F5</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1DDF06DF-9157-7418-1477-BDB0F7C7D7EE" referredColumn="F5873E39-A44E-DE93-839E-97064405F848"/>
+</associations>
+</Column>
+<Column name="tipo" id="201CF1B2-90E6-855B-BD26-07FEF2ED30FE">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Finalidade do endereço para o motorista, como casa, trabalho ou outro]]></commentInRDBMS>
+<generatorID>EECEC13D-90B0-6DB4-2C57-7BB16517CF7B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C38CAF45-2830-55F3-E41D-AB073D9FB3D4" name="T_ELV_MOTORISTA_ENDERECO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>3991301F-3C28-ABBD-4477-F7EB61F6070A</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="62D24662-FE81-CC9A-C5BC-159B0CE30FDE"/>
+<colUsage columnID="D80CF774-F859-D50A-ACC5-26C58AB2D87A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4650B106-89A2-67B0-A579-C6D554E13EAA" name="FK_MOTORISTA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>4E23BE9C-EB00-31DD-DE69-E1EC330968D6</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D80CF774-F859-D50A-ACC5-26C58AB2D87A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="12B1DDE0-BA9D-1AE2-7A74-293F3FFEB243" name="FK_ENDERECO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>8B0EC6B6-A035-3F16-9A86-A1131FB42D3B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="62D24662-FE81-CC9A-C5BC-159B0CE30FDE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

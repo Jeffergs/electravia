@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="E6092C7A-DF05-CFF4-2A23-F0CCA12D886E" name="Arc_5">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 18:33:18 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<entity>9DE7D8AB-949C-F44E-495A-5FC97231DA65</entity>
+<relations>
+<relationID>ACF73FE6-88A7-AFC9-01C2-D2FB6B23E4D7</relationID>
+<relationID>61068F48-C059-BE09-9DFB-66B2779D3853</relationID>
+</relations>
+</Arc>

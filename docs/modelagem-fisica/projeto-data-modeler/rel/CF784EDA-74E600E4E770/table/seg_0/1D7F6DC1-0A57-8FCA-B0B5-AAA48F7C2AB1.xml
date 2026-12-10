@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1D7F6DC1-0A57-8FCA-B0B5-AAA48F7C2AB1" name="T_ELV_VEICULO_CONECTOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa a compatibilidade entre um veículo e um tipo de conector, incluindo a potência máxima suportada pelo veículo nessa conexão]]></commentInRDBMS>
+<generatorID>89A7677F-62E9-C316-DF2F-9BFC2500FB60</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_veiculo" id="987B6D6A-BEC5-A59F-1A74-E0687D829732">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>8E6B0952-E5CA-C66B-3481-083E50F9D578</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0A660F90-5E0D-5E5C-C679-0831A345F12C" referredColumn="E393EF9C-7B49-7F7A-25BD-E241F170A472"/>
+</associations>
+</Column>
+<Column name="id_conector" id="DE591366-B05B-2411-ADA5-CE9BA53B0706">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>277A3734-1596-D4E1-BAFE-D1B024F49C33</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0351EB07-8632-0D67-BFC3-5DFD6AF3DBFE" referredColumn="F8B6DB45-F1DB-D4DF-7E38-416C115CCBC9"/>
+</associations>
+</Column>
+<Column name="potencia_maxima_kw" id="9F6F94F9-AE51-55FE-5BD2-E099247E892C">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:37:32 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,4,1</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="249F7F32-20A3-B539-1115-A298D226C51E" name="T_ELV_VEICULO_CONECTOR_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>4CC464F5-EA52-1A90-1D98-34B9C3F7D616</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="987B6D6A-BEC5-A59F-1A74-E0687D829732"/>
+<colUsage columnID="DE591366-B05B-2411-ADA5-CE9BA53B0706"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CB3E4BE0-198C-F0CA-C942-A1225EEA14B8" name="FK_VEICULO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>CD6186D5-C68C-F2A5-907B-50E523C44A03</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="987B6D6A-BEC5-A59F-1A74-E0687D829732"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3BC3D6D2-0FB8-6B59-02CA-C4C570BF4B32" name="FK_CONECTOR_VEICULO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>E46CF489-EEBD-9512-5BCC-6987516B46C7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DE591366-B05B-2411-ADA5-CE9BA53B0706"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_VEIC_CONEC_POT_MAX_KW" directorySegmentName="seg_0" id="4301D65A-FC6F-5D32-3176-F3332DC55A5C">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:38:15 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[potencia_maxima_kw > 0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

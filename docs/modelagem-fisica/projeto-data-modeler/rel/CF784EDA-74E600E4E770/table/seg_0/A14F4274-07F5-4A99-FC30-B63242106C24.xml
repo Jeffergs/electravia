@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A14F4274-07F5-4A99-FC30-B63242106C24" name="T_ELV_CONECTOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa um padrão de conector utilizado para o carregamento de veículos elétricos]]></commentInRDBMS>
+<generatorID>5C1A2696-EB9E-087E-3A61-9519BF2CA05F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_conector" id="F8B6DB45-F1DB-D4DF-7E38-416C115CCBC9">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>925A1763-7E1A-0FD3-53CC-8FCF7DB0A013</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_corrente" id="263B6F6B-8EFF-848C-70BD-E65A0D8B27BC">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Tipo de alimentação do conector, classificando-o como AC (Alternating Current): corrente alternada ou DC (Direct Current): corrente contínua.]]></commentInRDBMS>
+<generatorID>F8A381CC-95EF-7B0D-0312-AD64D652A5BF</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="padrao_conector" id="67EDFA2D-B45B-F610-57B3-A2B8865A7A57">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Padrão específico do conector:
+AC: TYPE_1, TYPE_2, TYPE_3, GB_T, 
+DC: CCS_1, CCS_2, CHAdeMO, GB_T
+TESLA
+]]></commentInRDBMS>
+<generatorID>1714BC4C-730B-8303-45C0-74A9AD7E09D4</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="992693DC-6C11-3768-D787-40F86E4397B2" name="T_ELV_CONECTOR_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>10550D45-C8AB-1A7C-EB59-D288B51976DA</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F8B6DB45-F1DB-D4DF-7E38-416C115CCBC9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_CONECTOR_PADRAO_CONECTOR" directorySegmentName="seg_0" id="B591389C-8EEF-3338-A838-DBE4D3E7AC4D">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 11:54:03 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[tipo_corrente = 'AC' AND padrao_conector IN ('TYPE_1', 'TYPE_2', 'TYPE_3', 'GB_T', 'TESLA')
+    OR
+tipo_corrente = 'DC' AND padrao_conector IN ('CCS_1', 'CCS_2', 'CHADEMO', 'GB_T', 'TESLA')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_CONECTOR_TIPO_CORRENTE" directorySegmentName="seg_1" id="431ED10B-E7A2-FF21-3B0C-FFD4E3FD4C5A">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 16:56:09 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[tipo_corrente IN ('AC', 'DC')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

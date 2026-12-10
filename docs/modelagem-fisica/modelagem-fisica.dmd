@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Modelagem ElectraViva" id="E5411BFE-308F-DBB8-4938-7B54E7F68A91" version="3.5">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-21 13:45:02 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>E5411BFE-308F-DBB8-4938-7B54E7F68A91</designId>
+</OSDM_Design>

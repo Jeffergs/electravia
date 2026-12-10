@@ -1,0 +1,54 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4D6D4BE6-B829-5C0A-D642-534192A993E1" name="T_ELV_MOTORISTA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa o motorista cadastrado na plataforma. Ele é responsável por utilizar veículos, realizar reservas, efetuar recargas, gerenciar seus endereços e meios de pagamento.]]></commentInRDBMS>
+<generatorID>F9BBBF0A-04FE-4D91-AE4D-A6B49946A451</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_usuario" id="F5873E39-A44E-DE93-839E-97064405F848">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>2BE81AAD-1719-AB0C-D15B-FF8C901FB39B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B9F74572-D301-606E-5FAC-DC28077D796C" referredColumn="FC32C180-35F7-0971-1B41-E8EBB00ED106"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="32F8838A-42B5-CA3C-1467-768EA73C6D3F" name="T_ELV_MOTORISTA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>D4CDF2B9-9B50-C239-F079-040B7C6FF55D</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F5873E39-A44E-DE93-839E-97064405F848"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9CA9FAE0-DDB7-F874-AFC5-EF2D76557BCE" name="FK_USUARIO_MOTORISTA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>F1D0C62B-0F34-1409-4B44-A45E2B71CE6B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F5873E39-A44E-DE93-839E-97064405F848"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

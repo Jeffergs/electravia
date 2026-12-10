@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_32" directorySegmentName="seg_0" id="C8922214-EE72-B71E-C050-BB6BAA728A75">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:50:33 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<sourcePk>F9C726EE-7B72-C9E6-2F36-48FFD7D3177B</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2F487633-0C50-E744-64EA-F50C6B4F8A21</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>512DBA38-40EF-8E60-6A83-10A8776117DB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

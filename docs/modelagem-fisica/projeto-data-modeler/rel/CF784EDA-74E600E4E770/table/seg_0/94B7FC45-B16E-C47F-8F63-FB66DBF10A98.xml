@@ -1,0 +1,203 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="94B7FC45-B16E-C47F-8F63-FB66DBF10A98" name="T_ELV_RESERVA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa a reserva de um carregador específico para um veículo durante determinado intervalo de tempo]]></commentInRDBMS>
+<generatorID>512DBA38-40EF-8E60-6A83-10A8776117DB</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_reserva" id="BAB06769-7F40-9CDF-A8F6-29F68201BEEA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>7D87C436-D1C6-FF84-9723-9DE34BDA056D</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_veiculo" id="B4F8E6CE-8E5C-4F09-DA34-24F924720AAF">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>D1255CD1-8351-FE02-C74C-25CE5C32D2FF</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FDBD2543-6E97-281F-E88A-6F5BB738FFA4" referredColumn="E393EF9C-7B49-7F7A-25BD-E241F170A472"/>
+</associations>
+</Column>
+<Column name="id_conector" id="1D19AD72-E99A-5660-2681-EA1CE81B0C8B">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:51:32 UTC</createdTime>
+<generatorID>C925B51C-7C91-14E1-B0C0-F62A8CC98F6F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="02ACED2C-C8AB-9D3D-E26D-1B8044146EEF" referredColumn="3C5681CF-FA03-EAC3-62FA-1FA52F63B9BB"/>
+</associations>
+</Column>
+<Column name="id_carregador" id="38977D0C-8986-3956-0EA3-A6108CB890C2">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:51:32 UTC</createdTime>
+<generatorID>983FA253-78C0-7B5C-E47A-A47DE24BF5FB</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="02ACED2C-C8AB-9D3D-E26D-1B8044146EEF" referredColumn="842B7668-AF81-099F-4E4D-7B4B16AB3720"/>
+</associations>
+</Column>
+<Column name="inicio_reserva" id="2E5AEB1A-8248-26B8-5C83-08011C7CA478">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Data e hora de início da reserva]]></commentInRDBMS>
+<generatorID>A5854FA1-1558-C436-97F3-C49C690569FE</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fim_reserva" id="77EC468D-00C5-C750-F680-E3165C074D01">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Data e hora de término da reserva]]></commentInRDBMS>
+<generatorID>7B8A077E-1148-5E43-7D88-2C9989F06072</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="st_reserva" id="04B623F9-E49C-28C7-D57B-1F9E7C7A36B9">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<comment><![CDATA[
+]]></comment>
+<commentInRDBMS><![CDATA[Estado da reserva: ATIVA, CONCLUIDA, CANCELADA ou EXPIRADA]]></commentInRDBMS>
+<generatorID>4204DE60-C1C4-5767-11CB-267FDE4F48B5</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tolerancia_tempo_cancelamento" id="E6A33455-9131-9BB9-F13D-58454C05E185">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Tempo, em minutos, de tolerância para cancelar a reserva sem pagar taxa monetária]]></commentInRDBMS>
+<generatorID>E21BE283-3027-36B0-848A-315FEB1E07DF</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="taxa_cancelamento" id="AA7349F7-22D1-89B2-AA03-EDD78B3017F3">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Taxa monetária aplicada ao cancelar a reserva após ultrapassar o tempo de  tolerancia para o cancelamento]]></commentInRDBMS>
+<generatorID>DB165E7B-DC92-301D-3D05-5B6BBEE505BD</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="16068FA3-0BDF-36E0-D3E3-00FD71FE7384" name="T_ELV_RESERVA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>1D80C661-3FAC-E0FC-E40B-B7F447047AA1</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BAB06769-7F40-9CDF-A8F6-29F68201BEEA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5D93CEFD-0C4C-899A-00ED-F6A783D9CF96" name="FK_VEICULO_RESERVA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>166CF33B-D385-3388-3E69-B62D3E6C68D7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B4F8E6CE-8E5C-4F09-DA34-24F924720AAF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="78F5E306-CEA6-B613-D188-5BD5BE904771" name="FK_CARREGADOR_CONECTOR">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:51:32 UTC</createdTime>
+<generatorID>C8922214-EE72-B71E-C050-BB6BAA728A75</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="38977D0C-8986-3956-0EA3-A6108CB890C2"/>
+<colUsage columnID="1D19AD72-E99A-5660-2681-EA1CE81B0C8B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_RESERV_FIM_RESERVA" directorySegmentName="seg_1" id="737A22FB-CB78-2706-4E3C-7601C8D50EC6">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 11:47:44 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[fim_reserva > inicio_reserva]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_RESERV_ST_RESERVA" directorySegmentName="seg_1" id="2FBCEBB8-7322-1C84-B286-66AC58F4BAD0">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 11:51:37 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[st_reserva IN ('ATIVA','CONCLUIDA','CANCELADA','EXPIRADA')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_RESERV_TOLERANCIA_TP_CANCEL" directorySegmentName="seg_1" id="25FBA13A-F132-7D0A-C7D3-97ED4616ADAD">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 11:51:37 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[tolerancia_tempo_cancelamento BETWEEN 0 AND 5]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_RESERV_TAXA_CANCEL" directorySegmentName="seg_1" id="ABAFD942-0800-BAF0-DD4F-39C69FF67F59">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 11:52:16 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[taxa_cancelamento > 0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

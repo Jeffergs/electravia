@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="24F1B58E-7A9D-FA9C-7B2D-802DF4DB97C5" name="T_ELV_OPERADOR_ELETROPOSTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>9C52236B-237E-48E5-19FE-05D6A2992A69</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_usuario" id="33870F1B-1469-0D3B-E349-6657CA53C591">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>76D35488-F61B-E583-481C-5B827965319C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="03BCF7E5-B6FB-589C-2E56-9217F1C62A4F" referredColumn="801B2DA4-25AE-F6E3-D1C8-738E5396C307"/>
+</associations>
+</Column>
+<Column name="id_eletroposto" id="AC559FBB-4E47-6286-4D1E-0C50E75953BB">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>DB12D8D8-D23B-233E-90B1-01A3630ADB5E</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="75A46708-ED9C-2923-87BC-C142344A8ED6" referredColumn="F64EBBBF-0E90-FEF7-AFB1-DC4FCDED7C32"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="16BF4236-1D80-D15B-ADD4-4AD751D06428" name="T_ELV_OPERADOR_ELETROPOSTO_PK">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 12:56:32 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="33870F1B-1469-0D3B-E349-6657CA53C591"/>
+<colUsage columnID="AC559FBB-4E47-6286-4D1E-0C50E75953BB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EF74FBF1-B9A8-B2A4-EBC3-4B5C8CACD03C" name="FK_OPERADOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>8102E0AD-D462-193A-B463-71B168FFFF53</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="33870F1B-1469-0D3B-E349-6657CA53C591"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="816F4F77-7A02-D18D-C60C-E198F6BB4702" name="FK_ELETROPOSTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>1523A613-AB70-5FC7-2B64-AB92E1560E8F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AC559FBB-4E47-6286-4D1E-0C50E75953BB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

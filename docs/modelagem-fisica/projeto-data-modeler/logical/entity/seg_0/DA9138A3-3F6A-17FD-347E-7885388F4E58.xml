@@ -1,0 +1,107 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DA9138A3-3F6A-17FD-347E-7885388F4E58" name="T ELV PAGAMENTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-21 14:00:23 UTC</createdTime>
+<comment><![CDATA[Representa o pagamento associado a uma recarga e seu estado de processamento.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id pagamento" id="B1342F68-D645-68B2-F8F4-A9D165BB3C49">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:00:20 UTC</createdTime>
+<comment><![CDATA[Identificador único do pagamento.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id recarga" id="6D50E206-5C9F-5FAF-3AD9-CB3E7942EBF9">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 21:34:33 UTC</createdTime>
+<comment><![CDATA[Identificador único da recarga.]]></comment>
+<generatorID>B1F945AC-9DA3-BBAB-6C1E-7C45928B47AF</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>9733533E-296A-37E6-A231-20BD52A27E60</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="vl total pagamento" id="073E6D34-5567-94CE-F177-778589633E17">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:00:30 UTC</createdTime>
+<comment><![CDATA[Valor total que deve ser pago pela recarga.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt pagamento" id="5C5C7A23-3E8B-399A-9CC1-50FDD4C756AA">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:01:25 UTC</createdTime>
+<comment><![CDATA[Data e hora de realização do pagamento.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="st pagamento" id="B4EE4339-94EB-6CFE-B07D-B54A5D30B544">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:02:16 UTC</createdTime>
+<comment><![CDATA[Estado do pagamento: PENDENTE, APROVADO, RECUSADO, CANCELADO OU ESTORNADO]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FA069D80-F559-37F3-EA4F-35F56E5D272E" name="T_ELV_PAGAMENTO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:00:29 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B1342F68-D645-68B2-F8F4-A9D165BB3C49</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

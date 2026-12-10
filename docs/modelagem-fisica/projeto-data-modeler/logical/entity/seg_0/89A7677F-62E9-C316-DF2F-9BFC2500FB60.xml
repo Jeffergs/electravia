@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="89A7677F-62E9-C316-DF2F-9BFC2500FB60" name="T ELV VEICULO CONECTOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:41:54 UTC</createdTime>
+<comment><![CDATA[Representa a compatibilidade entre um veículo e um tipo de conector, incluindo a potência máxima suportada pelo veículo nessa conexão.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="T ELV VEICULO id veiculo" id="8E6B0952-E5CA-C66B-3481-083E50F9D578">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 19:15:08 UTC</createdTime>
+<comment><![CDATA[Identificador único do veículo.]]></comment>
+<generatorID>CD6186D5-C68C-F2A5-907B-50E523C44A03</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>A7535819-C83D-D997-DB90-3A9110D97117</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="T ELV CONECTOR id conector" id="277A3734-1596-D4E1-BAFE-D1B024F49C33">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 19:15:23 UTC</createdTime>
+<comment><![CDATA[Identificador único do conector.]]></comment>
+<generatorID>E46CF489-EEBD-9512-5BCC-6987516B46C7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>925A1763-7E1A-0FD3-53CC-8FCF7DB0A013</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="potencia_maxima_kw" id="F9D72DA3-AE03-E37B-39AE-DE5C4E69FA24">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:43:22 UTC</createdTime>
+<comment><![CDATA[Potência máxima de carregamento suportada pelo veículo utilizando esse conector, em quilowatts (kW).]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,4,1</ownDataTypeParameters>
+</Attribute>
+<Attribute name="potencia maxima dc kw" id="742A7927-BD7D-B21B-5650-D8322ADEE2C7">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:49:06 UTC</createdTime>
+<generatorID>9F6F94F9-AE51-55FE-5BD2-E099247E892C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,4,1</ownDataTypeParameters>
+</Attribute>
+<Attribute name="potencia maxima ac kw" id="EC216A5D-D7D5-01E6-2D7E-52BC7AFE84AA">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:49:06 UTC</createdTime>
+<generatorID>18A9BB0A-74B3-D4F2-9932-F1E8ED097628</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,4,1</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4CC464F5-EA52-1A90-1D98-34B9C3F7D616" name="T_ELV_VEICULO_CONECTOR_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:42:37 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>8E6B0952-E5CA-C66B-3481-083E50F9D578</attributeRef>
+<attributeRef>277A3734-1596-D4E1-BAFE-D1B024F49C33</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

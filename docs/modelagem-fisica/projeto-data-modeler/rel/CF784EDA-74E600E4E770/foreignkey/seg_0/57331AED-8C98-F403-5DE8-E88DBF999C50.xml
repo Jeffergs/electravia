@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="57331AED-8C98-F403-5DE8-E88DBF999C50" containerWithKeyObject="C414DF9D-02F7-C22C-C1E9-7468898B1743" localFKIndex="43DDC7E2-FE5A-78D6-C7BB-A3A150D3B38E" name="FK_VEICULO_RECARGA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>689A4CE7-D5F8-99AA-070F-4B0B8CF09C5C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<referredTableLongName>T_ELV_VEICULO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>883F9AEB-4F04-FBEB-8A96-AE341FB72955</referredTableID>
+<keyObject>D7556AEC-2222-FDB1-5ED0-A4D482368F99</keyObject>
+<referredKeyID>D7556AEC-2222-FDB1-5ED0-A4D482368F99</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_veiculo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

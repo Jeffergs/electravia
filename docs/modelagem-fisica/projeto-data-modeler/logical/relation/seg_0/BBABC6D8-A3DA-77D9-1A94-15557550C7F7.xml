@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="T ELV PAGAMENTO ITEM T ELV MEIO PAGAMENTO FK" directorySegmentName="seg_0" id="BBABC6D8-A3DA-77D9-1A94-15557550C7F7">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 07:47:53 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<sourcePk>3161A887-BD65-229E-9B52-52DF3963B47E</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9DE7D8AB-949C-F44E-495A-5FC97231DA65</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8912181D-8B7F-8801-122C-8AB65D5D6230</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

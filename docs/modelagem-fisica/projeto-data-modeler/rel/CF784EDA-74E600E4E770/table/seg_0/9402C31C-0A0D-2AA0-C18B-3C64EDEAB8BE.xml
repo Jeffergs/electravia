@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9402C31C-0A0D-2AA0-C18B-3C64EDEAB8BE" name="T_ELV_ELETROPOSTO_FAVORITO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa o vínculo entre um motorista e um eletroposto marcado como favorito pelo motorista. Um motorista não pode cadastrar o mesmo eletroposto como favorito mais de uma vez.]]></commentInRDBMS>
+<generatorID>6F5FC8F3-7072-A5E4-9D47-D77859663AFB</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_favorito" id="7F965270-8BB0-2144-689E-C5A4837C68FF">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>4BBB0710-961A-7EC7-00E8-FA829285448A</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_usuario" id="289E5C41-8F84-4B5A-C487-EDA78228747F">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>E5BBFA73-1003-D2AC-A714-A665D83E744F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AC088213-333D-40A0-70C7-423AEF14FA07" referredColumn="F5873E39-A44E-DE93-839E-97064405F848"/>
+</associations>
+</Column>
+<Column name="id_eletroposto" id="38094AE8-48BE-90F0-6163-8F6007523765">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>279D487D-645D-A7DD-BA19-6DDF62694ED7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="083A5E6A-476E-9F86-73CD-3FA3957B6BC5" referredColumn="F64EBBBF-0E90-FEF7-AFB1-DC4FCDED7C32"/>
+</associations>
+</Column>
+<Column name="dt_cadastro" id="08664F5A-E1E7-5688-00CD-D2DC080BBBE6">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Data e hora em que o eletroposto foi adicionado aos favoritos]]></commentInRDBMS>
+<generatorID>F3211628-E551-88E5-749E-31576FE6D08B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7574BCE4-FA2C-0E76-6A9D-AB73C73602BD" name="T_ELV_ELETROPOSTO_FAVORITO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>DF30B925-51D6-6DD3-9CC7-A4E645E0E0D8</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7F965270-8BB0-2144-689E-C5A4837C68FF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="65667438-6F68-AF68-64E8-10811CFB69BA" name="FAV_UN_USUARIO_ELETROP">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-07 15:29:58 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="289E5C41-8F84-4B5A-C487-EDA78228747F"/>
+<colUsage columnID="38094AE8-48BE-90F0-6163-8F6007523765"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F66CB9A4-9C05-56DA-E2E9-F09B3BD89DF8" name="FK_MOTORISTA_FAVORITA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>A3320444-FA7B-91AC-1755-52DCED070BC5</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="289E5C41-8F84-4B5A-C487-EDA78228747F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="30E69333-F3BA-8ADE-CEA5-9B5B079D9065" name="FK_ELETROPOSTO_FAVORITO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>8C98C8F9-8783-9BE5-36D5-E30981A9E804</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="38094AE8-48BE-90F0-6163-8F6007523765"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

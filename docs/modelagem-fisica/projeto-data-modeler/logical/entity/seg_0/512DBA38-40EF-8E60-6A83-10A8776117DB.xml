@@ -1,0 +1,184 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="512DBA38-40EF-8E60-6A83-10A8776117DB" name="T ELV RESERVA">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:58:16 UTC</createdTime>
+<comment><![CDATA[Representa a reserva de um carregador específico para um veículo durante determinado intervalo de tempo.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id reserva" id="7D87C436-D1C6-FF84-9723-9DE34BDA056D">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:58:32 UTC</createdTime>
+<comment><![CDATA[Identificador único da reserva.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id carregador" id="A4D05A0A-2335-1437-F5C1-4C9E0695B979">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 21:17:22 UTC</createdTime>
+<comment><![CDATA[Identificador único do carregador.]]></comment>
+<generatorID>24371CA4-4C0B-7BA0-5BF6-EDFFDF1ED0B4</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>161261DA-70A7-77E4-0C79-90E6A2631A30</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id conector" id="C925B51C-7C91-14E1-B0C0-F62A8CC98F6F">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:50:33 UTC</createdTime>
+<comment><![CDATA[Identificador único do conector.]]></comment>
+<generatorID>C8922214-EE72-B71E-C050-BB6BAA728A75</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>09B5E4C8-2F7F-7F74-0DD7-B06452600A60</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id veiculo" id="D1255CD1-8351-FE02-C74C-25CE5C32D2FF">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 21:18:39 UTC</createdTime>
+<comment><![CDATA[Identificador único do veículo.]]></comment>
+<generatorID>166CF33B-D385-3388-3E69-B62D3E6C68D7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>A7535819-C83D-D997-DB90-3A9110D97117</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="inicio reserva" id="A5854FA1-1558-C436-97F3-C49C690569FE">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:58:41 UTC</createdTime>
+<comment><![CDATA[Data e hora de início da reserva.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fim reserva" id="7B8A077E-1148-5E43-7D88-2C9989F06072">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:59:05 UTC</createdTime>
+<comment><![CDATA[Data e hora de término da reserva.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="st reserva" id="4204DE60-C1C4-5767-11CB-267FDE4F48B5">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:59:23 UTC</createdTime>
+<comment><![CDATA[Estado da reserva: ATIVA, CONCLUIDA, CANCELADA ou EXPIRADA
+]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tolerancia tempo cancelamento" id="E21BE283-3027-36B0-848A-315FEB1E07DF">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-26 22:58:27 UTC</createdTime>
+<comment><![CDATA[Tempo, em minutos, de tolerância para cancelar a reserva sem pagar taxa monetária.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="taxa cancelamento" id="DB165E7B-DC92-301D-3D05-5B6BBEE505BD">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-26 22:57:52 UTC</createdTime>
+<comment><![CDATA[Taxa monetária aplicada após ultrapassar o tempo de tolerância para cancelar a reserva.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="T ELV CARREGADOR id carregador" id="983FA253-78C0-7B5C-E47A-A47DE24BF5FB">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:50:33 UTC</createdTime>
+<comment><![CDATA[Identificador único do carregador.]]></comment>
+<generatorID>C8922214-EE72-B71E-C050-BB6BAA728A75</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>1D00F6F2-8131-611C-0086-D8D60876C473</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1D80C661-3FAC-E0FC-E40B-B7F447047AA1" name="T_ELV_RESERVA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 18:58:39 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7D87C436-D1C6-FF84-9723-9DE34BDA056D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

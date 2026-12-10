@@ -1,0 +1,165 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B0FE2BC6-8EDD-7823-A7CD-95739BF4E8F9" name="T ELV CARTAO CREDITO">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:41:57 UTC</createdTime>
+<comment><![CDATA[Representa um cartão de crédito cadastrado pelo motorista para utilização em operações financeiras da plataforma.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id meio pagamento" id="01258C5D-5B18-37F2-A08D-66D4585F6923">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 08:03:59 UTC</createdTime>
+<generatorID>61068F48-C059-BE09-9DFB-66B2779D3853</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>BDBE75CC-7ECA-D452-980F-9FF5D7A02FEB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nm titular" id="3B99E558-AD3E-50EB-90BB-20E8BE237F8F">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:42:30 UTC</createdTime>
+<comment><![CDATA[Nome do titular do cartão.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>70</dataTypeSize>
+<ownDataTypeParameters>70,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ultimos quatro digitos" id="349225BE-07A8-32C2-F5C3-B9E38F68D0AA">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:42:49 UTC</createdTime>
+<comment><![CDATA[Últimos quatro dígitos do cartão utilizados para identificação visual.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_validade" id="0C99B111-0B29-F6F0-FCB0-045BD113A398">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:45:46 UTC</createdTime>
+<comment><![CDATA[Ano e mês de vencimento do cartão.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="bandeira" id="C461AF54-5EA0-4932-D304-5A853E7A9D88">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:46:25 UTC</createdTime>
+<comment><![CDATA[Bandeira do cartão de crédito, como Visa ou Mastercard.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="padrao" id="7507AC4E-F14D-2EE9-33D2-AA780D6F28B4">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:46:31 UTC</createdTime>
+<comment><![CDATA[Indica se um determinado cartão é o meio de pagamento padrão do motorista ao escolher um cartão de crédito.
+S = Sim
+N = Não]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ativo" id="59822A80-3F4C-0C3D-7188-90F7D51697D2">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:46:42 UTC</createdTime>
+<comment><![CDATA[Indica se o cartão está ativo ou não está ativo para utilização
+S = Sim
+N = Não]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="mes validade" id="FE228661-E144-782B-DD05-2CC9CD09B641">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:49:06 UTC</createdTime>
+<generatorID>50303E07-86AF-0823-6543-17A3F8C630E1</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ano validade" id="619954A7-8393-A5E0-AD06-5A535F76EF92">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:49:06 UTC</createdTime>
+<generatorID>34039751-8D49-68F1-9537-B943BB22EF4B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F813B417-C1FC-7743-9BF2-FAA6BAA95C56" name="T_ELV_CARTAO_CREDITO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:42:28 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>01258C5D-5B18-37F2-A08D-66D4585F6923</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

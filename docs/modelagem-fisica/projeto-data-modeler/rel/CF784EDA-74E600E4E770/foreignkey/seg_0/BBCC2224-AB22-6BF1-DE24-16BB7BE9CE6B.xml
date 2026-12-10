@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BBCC2224-AB22-6BF1-DE24-16BB7BE9CE6B" containerWithKeyObject="2685A592-D256-D267-13F9-E79F627A0854" localFKIndex="C50A734D-AFCD-433B-7ED0-73192BC4F940" name="FK_MEIO_PAGAMENTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>BBABC6D8-A3DA-77D9-1A94-15557550C7F7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<referredTableLongName>T_ELV_MEIO_PAGAMENTO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E3E1940C-636B-A982-FBC3-C46716431037</referredTableID>
+<keyObject>BF7BB4D7-735E-5C95-BEF5-BC4B7C0ED55A</keyObject>
+<referredKeyID>BF7BB4D7-735E-5C95-BEF5-BC4B7C0ED55A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_meio_pagamento</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

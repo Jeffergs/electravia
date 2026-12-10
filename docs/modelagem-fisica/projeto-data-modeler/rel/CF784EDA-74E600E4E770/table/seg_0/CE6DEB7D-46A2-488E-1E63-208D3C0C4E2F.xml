@@ -1,0 +1,226 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CE6DEB7D-46A2-488E-1E63-208D3C0C4E2F" name="T_ELV_PLANO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Define os planos de assinatura oferecidos pela ElectraViva e os benefícios concedidos aos motoristas assinantes]]></commentInRDBMS>
+<generatorID>501FFB2F-D4E1-BB9B-D467-FEF2E70A8A97</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_plano" id="4018771F-6943-A55E-7A85-1260BCBF7471">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>21D1F6AF-307D-77EC-7669-19CCBB71C33C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nm_plano" id="686D0C22-89A6-DFE1-5406-89B190B5F084">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nome do plano de assinatura]]></commentInRDBMS>
+<generatorID>E5A5AD18-8DB1-4606-09A8-E98CF2EB18F8</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descricao" id="09F76762-010E-8F4B-3AE5-3CC223102CD7">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Descrição das características e benefícios oferecidos pelo plano]]></commentInRDBMS>
+<generatorID>E5D2727A-E59C-B179-1F75-166955BE6AC0</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="vl_mensal" id="05A4B70F-E370-B4D6-2A8A-7014CF1C0372">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Valor cobrado mensalmente pela assinatura do plano]]></commentInRDBMS>
+<generatorID>D1002DC0-625A-B0E3-6436-7B60A5588FA7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="desconto_tarifa_energia" id="4BB95D24-C208-6394-48C6-02CAE573837C">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Percentual de desconto aplicado sobre o valor total da tarifa de energia para assinantes do plano]]></commentInRDBMS>
+<generatorID>AD905F29-7976-0701-CC03-953948DB44C9</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="desconto_baixa_demanda" id="EBC09050-90D7-2D6E-6753-295431A00A18">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Percentual de desconto adicional aplicado às recargas realizadas em horários de menor demanda]]></commentInRDBMS>
+<generatorID>17339171-5453-2968-A5EC-3EE3DCCB8214</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prioridade_reserva" id="77E79917-54C8-8265-16A1-EC1F0C95C5C2">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nível de prioridade concedido ao assinante na disputa pela reserva de carregadores. Opções: SIM ou NÃO]]></commentInRDBMS>
+<generatorID>59A00766-67F5-2111-CE0A-3E807A703233</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tempo_reserva_estendida" id="49682D82-EB21-D5E9-7D76-DBAD9C7819BB">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Tempo adicional de reserva concedido ao assinante em relação ao período padrão. Medido em minutos]]></commentInRDBMS>
+<generatorID>B1E1DB25-2FA9-555A-5A36-F4334F9F1012</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="desconto_taxa_ociosidade" id="14CAC6EA-0634-D99E-B64E-827B6E353BE9">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Percentual de redução aplicado à taxa de ociosidade para assinantes do plano]]></commentInRDBMS>
+<generatorID>F4A403B3-7DBF-9BCF-6A15-350938236A10</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tolerancia_ociosidade" id="3E387EAE-1943-4421-1694-0D84A9C0C76F">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Tempo de tolerância de ociosidade concedido pelo plano antes da aplicação da cobrança. Medida em minutos]]></commentInRDBMS>
+<generatorID>56E7EEC7-EDA1-DF3D-F48E-606AD380E4EF</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="st_plano" id="19521A2D-FE25-8142-1118-834404700A55">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Situação atual do plano, indicando se está disponível para contratação. Opções:
+ATIVO: O plano pode ser contratado.
+INATIVO: O plano não pode receber novas assinaturas, mas continua existindo para preservar o histórico das assinaturas que o utilizaram]]></commentInRDBMS>
+<generatorID>DA0B3A6A-65CB-3118-8DFB-03C4A0452C20</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="37A3ADC5-7748-FE30-297B-0B945C643E13" name="T_ELV_PLANO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>BDDCB472-98DF-90A1-0E2B-0ABC625DF2E8</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4018771F-6943-A55E-7A85-1260BCBF7471"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_PLAN_VALOR_MENSAL" directorySegmentName="seg_0" id="F29538A5-32E5-B37E-FF13-57BC884118F0">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 16:52:01 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[vl_mensal >= 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_PLAN_PRIORIDADE_RESERVA" directorySegmentName="seg_0" id="955500DC-AB6A-2428-8F05-5AC5F131DDB3">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 16:54:08 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[prioridade_reserva IN ('SIM','NAO')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_PLAN_ST_PLANO" directorySegmentName="seg_0" id="34FB8E34-6048-A2E9-365C-3B05647854CD">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 16:54:08 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[st_plano IN ('ATIVO','INATIVO')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_PLAN_DESC_TARIFA_ENERGIA" directorySegmentName="seg_0" id="87BFE76A-A48B-76E6-85F1-A5FD092B0EBB">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 16:58:54 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[desconto_tarifa_energia BETWEEN 0 AND 50]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_PLAN_DESC_BAIXA_DEMANDA" directorySegmentName="seg_0" id="8A97F77A-9587-DF9D-BD76-AF222FC91521">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:00:08 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[desconto_baixa_demanda BETWEEN 0 AND 35
+]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_PLAN_TEMP_RESERVA_ESTENDIDA" directorySegmentName="seg_0" id="CBD643CE-FA2F-FA8F-B2FD-CAD228493FFC">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:02:03 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[tempo_reserva_estendida BETWEEN 0 AND 15]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_PLAN_TAXA_OCIOSIDADE" directorySegmentName="seg_0" id="F37DB6D0-3729-4487-31CB-9957DE8F73D7">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:02:56 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[desconto_taxa_ociosidade BETWEEN 0 AND 100]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_PLAN_TOLERANCIA_OCIOSIDADE" directorySegmentName="seg_0" id="4FA88089-211B-FD1D-CF32-07007E3A9E09">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:06:22 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[tolerancia_ociosidade >= 5]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

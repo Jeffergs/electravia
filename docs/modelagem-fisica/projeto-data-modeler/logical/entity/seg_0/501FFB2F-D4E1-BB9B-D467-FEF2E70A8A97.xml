@@ -1,0 +1,195 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="501FFB2F-D4E1-BB9B-D467-FEF2E70A8A97" name="T ELV PLANO">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:11:07 UTC</createdTime>
+<comment><![CDATA[Define os planos de assinatura oferecidos pela ElectraViva e os benefícios concedidos aos motoristas assinantes.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id plano" id="21D1F6AF-307D-77EC-7669-19CCBB71C33C">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:11:35 UTC</createdTime>
+<comment><![CDATA[Identificador único do plano de assinatura.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nm plano" id="E5A5AD18-8DB1-4606-09A8-E98CF2EB18F8">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:11:47 UTC</createdTime>
+<comment><![CDATA[Nome do plano de assinatura.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="descricao" id="E5D2727A-E59C-B179-1F75-166955BE6AC0">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:11:54 UTC</createdTime>
+<comment><![CDATA[Descrição das características e benefícios oferecidos pelo plano.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>70</dataTypeSize>
+<ownDataTypeParameters>70,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="valor mensal" id="D1002DC0-625A-B0E3-6436-7B60A5588FA7">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:12:03 UTC</createdTime>
+<comment><![CDATA[Valor cobrado mensalmente pela assinatura do plano.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="desconto tarifa energia" id="AD905F29-7976-0701-CC03-953948DB44C9">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:12:10 UTC</createdTime>
+<comment><![CDATA[Percentual de desconto aplicado sobre o valor total da tarifa de energia para assinantes do plano.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="desconto baixa demanda" id="17339171-5453-2968-A5EC-3EE3DCCB8214">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:12:16 UTC</createdTime>
+<comment><![CDATA[Percentual de desconto adicional aplicado às recargas realizadas em horários de menor demanda.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prioridade reserva" id="59A00766-67F5-2111-CE0A-3E807A703233">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:12:37 UTC</createdTime>
+<comment><![CDATA[Nível de prioridade concedido ao assinante na disputa pela reserva de carregadores.
+Opções: SIM ou NÃO.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tempo reserva estendida" id="B1E1DB25-2FA9-555A-5A36-F4334F9F1012">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:12:46 UTC</createdTime>
+<comment><![CDATA[Tempo adicional de reserva concedido ao assinante em relação ao período padrão. Medido em minutos]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="desconto taxa ociosidade" id="F4A403B3-7DBF-9BCF-6A15-350938236A10">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:12:48 UTC</createdTime>
+<comment><![CDATA[Percentual de redução aplicado à taxa de ociosidade para assinantes do plano.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,4,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tolerancia ociosidade" id="56E7EEC7-EDA1-DF3D-F48E-606AD380E4EF">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:12:58 UTC</createdTime>
+<comment><![CDATA[Tempo de tolerância de ociosidade concedido pelo plano antes da aplicação da cobrança. Medida em minutos]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="st plano" id="DA0B3A6A-65CB-3118-8DFB-03C4A0452C20">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:13:04 UTC</createdTime>
+<comment><![CDATA[Situação atual do plano, indicando se está disponível para contratação. Opções:
+ATIVO: O plano pode ser contratado.
+INATIVO: O plano não pode receber novas assinaturas, mas continua existindo para preservar o histórico das assinaturas que o utilizaram]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BDDCB472-98DF-90A1-0E2B-0ABC625DF2E8" name="T_ELV_PLANO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-30 22:11:44 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>21D1F6AF-307D-77EC-7669-19CCBB71C33C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

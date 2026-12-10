@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9DE7D8AB-949C-F44E-495A-5FC97231DA65" name="T ELV MEIO PAGAMENTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-29 23:16:40 UTC</createdTime>
+<comment><![CDATA[Um meio de pagamento não pode compor o mesmo pagamento mais de uma vez.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id meio pagamento" id="BDBE75CC-7ECA-D452-980F-9FF5D7A02FEB">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-29 23:30:42 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id usuario" id="2440577D-98B1-CB12-1E97-B0697B3F2866">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 23:17:53 UTC</createdTime>
+<generatorID>F05BFB2B-CD51-9D2D-ED15-3F6C2311E833</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>2BE81AAD-1719-AB0C-D15B-FF8C901FB39B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3161A887-BD65-229E-9B52-52DF3963B47E" name="T_ELV_MEIO_PAGAMENTO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-29 23:30:51 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>BDBE75CC-7ECA-D452-980F-9FF5D7A02FEB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

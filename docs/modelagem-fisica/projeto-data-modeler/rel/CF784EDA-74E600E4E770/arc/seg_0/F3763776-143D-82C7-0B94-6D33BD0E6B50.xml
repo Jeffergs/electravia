@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="F3763776-143D-82C7-0B94-6D33BD0E6B50" name="Arc_5">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>E3E1940C-636B-A982-FBC3-C46716431037</table>
+<discriminatorColumn>FA21DA63-7C51-DBF3-F0B1-809A95897593</discriminatorColumn>
+<fkeys>
+<fkeyID>0E0F0D4A-8374-D951-8AD2-B17BDB7D1106</fkeyID>
+<fkeyID>D3946CA9-0894-1980-C27E-0A28F976AE3F</fkeyID>
+</fkeys>
+</FKArc>

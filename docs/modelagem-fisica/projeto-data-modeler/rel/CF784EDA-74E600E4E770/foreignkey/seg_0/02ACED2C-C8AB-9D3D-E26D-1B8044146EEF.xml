@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="02ACED2C-C8AB-9D3D-E26D-1B8044146EEF" containerWithKeyObject="94B7FC45-B16E-C47F-8F63-FB66DBF10A98" localFKIndex="78F5E306-CEA6-B613-D188-5BD5BE904771" name="FK_CARREGADOR_CONECTOR">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 13:51:32 UTC</createdTime>
+<generatorID>C8922214-EE72-B71E-C050-BB6BAA728A75</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<referredTableLongName>T_ELV_CARREGADOR_CONECTOR</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3594C837-5A42-737E-107E-02AE410E0998</referredTableID>
+<keyObject>1DCD74E9-187F-5352-6072-BA76F53D2A90</keyObject>
+<referredKeyID>1DCD74E9-187F-5352-6072-BA76F53D2A90</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_carregador,id_conector</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

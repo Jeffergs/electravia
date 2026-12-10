@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="FC030948-B0C2-C517-04F4-72A6D651A874" name="T ELV TRANSACAO CARTEIRA">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-21 14:00:10 UTC</createdTime>
+<comment><![CDATA[Representa uma movimentação financeira realizada sobre o saldo da carteira do motorista.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id transacao carteira" id="7F8098ED-8207-B3F4-13FA-25421C9A7460">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:30:07 UTC</createdTime>
+<comment><![CDATA[Identificador único da transação da carteira.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="T ELV CARTEIRA T ELV MEIO PAGAMENTO id meio pagamento" id="412E9B7A-F4DE-328A-A447-EBC420C40325">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 21:58:55 UTC</createdTime>
+<generatorID>65E1DD55-834C-A455-897D-E697F70DA27F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>B61E0EC2-AA83-1F77-A45B-88AC10596616</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo transacao" id="230DDC85-C938-5178-1359-56BCD84A68CE">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:30:30 UTC</createdTime>
+<comment><![CDATA[Tipo da movimentação financeira realizada na carteira: deposito, pagamento ou estorno.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="metodo transacao" id="B43D96F4-AC5D-3E4D-FC54-6E4B795ACC88">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:31:49 UTC</createdTime>
+<comment><![CDATA[Meio utilizado para realizar o depósito de valores na carteira: PIX ou cartão de crédito.
+
+metodo_transacao deve ser informado somente quando tipo_transacao = DEPOSITO.
+
+Para os demais tipos de transação, o atributo deve permanecer nulo. Logo é atributo opcional.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>17</dataTypeSize>
+<ownDataTypeParameters>17,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="vl transacao" id="4DCCD2A7-54AD-975F-5D90-FDEB7C45700E">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:31:23 UTC</createdTime>
+<comment><![CDATA[Valor monetário da movimentação financeira realizada na carteira.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt transacao" id="72BD2E3D-570A-C2EA-E216-BD890BBABC6D">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:35:47 UTC</createdTime>
+<comment><![CDATA[Data e hora em que a movimentação financeira foi realizada na carteira.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="DA67F0F4-1090-523A-F163-E451CE020D94" name="T_ELV_TRANSACAO_CARTEIRA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:30:29 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7F8098ED-8207-B3F4-13FA-25421C9A7460</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

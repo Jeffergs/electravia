@@ -1,0 +1,185 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="619078BC-0114-7737-5FF9-6BC0FE3C77EF" name="T_ELV_ENDERECO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa uma localização física utilizada para identificar endereços de motoristas e eletropostos]]></commentInRDBMS>
+<generatorID>A814B810-8E7E-9CC1-CDCA-6728E3434BB3</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_endereco" id="CF225505-6A45-8A0D-C374-BAFFF5591A64">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>44CCD6B1-5350-94A0-D4F3-5F832BA63003</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cep" id="7FD920FF-1563-D5B0-5EAD-BDEE1CC833F9">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Código de Endereçamento Postal do endereço. Colocado como CHAR pra aceitar zeros à esquerda]]></commentInRDBMS>
+<generatorID>0A37A96C-B264-193B-1EAE-971319CF76A3</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8</dataTypeSize>
+<ownDataTypeParameters>8,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="logradouro" id="1BFDA331-02F8-0CAC-E76C-1F497BF206A5">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nome da rua, avenida ou outro logradouro do endereço]]></commentInRDBMS>
+<generatorID>1607B8AF-C902-D074-D8C2-EB40CAFE45B4</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero" id="8C5548F6-DA79-C86B-55AB-DB632B7E8251">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>3F6F99CC-0DAA-FFFE-B622-4CE592786D38</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="complemento" id="F18C4795-49A6-E4EF-6855-9CED56DE6439">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Informação complementar para localização do endereço]]></commentInRDBMS>
+<generatorID>560B788A-12FE-6526-47F1-DF4C3C2941E7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="bairro" id="8BCB3226-0F43-F2BA-E27B-DED9B0E6B998">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Bairro ou região onde o endereço está localizado]]></commentInRDBMS>
+<generatorID>B9847B83-E46D-A7F2-46E3-2A17F6FE3904</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>120</dataTypeSize>
+<ownDataTypeParameters>120,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cidade" id="73F04E66-0EB7-EC11-5007-537140FB8CE6">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cidade onde o endereço está localizado]]></commentInRDBMS>
+<generatorID>21F8C6F9-FD30-5B47-7677-EB48CA9B0DF2</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>90</dataTypeSize>
+<ownDataTypeParameters>90,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado" id="73832ABD-DB58-1663-08C9-79A0F7E75039">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Estado ou unidade federativa onde o endereço está localizado]]></commentInRDBMS>
+<generatorID>A31B3176-D1EA-F655-0DE0-F94D5BF9662C</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="latitude" id="860DE0B6-B40C-1C23-188C-DB2A8F91DFB7">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Coordenada geográfica de latitude do endereço (útil paraAPI Google Maps)]]></commentInRDBMS>
+<generatorID>5BEB73FA-8E8C-97E3-AA00-359134B32317</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,9,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="longitude" id="45F9357D-A7DF-AA38-45B6-3274504A0574">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Coordenada geográfica de longittude do endereço (útil para API Google Maps)]]></commentInRDBMS>
+<generatorID>619295C3-5E44-520F-68F8-19887947E96D</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,10,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2EFA9F09-BD2C-D6D2-36DB-BE1FFB40B53A" name="T_ELV_ENDERECO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>6458FA36-29A9-7BCC-D652-B7311D682BFD</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CF225505-6A45-8A0D-C374-BAFFF5591A64"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_ENDERECO_CEP" directorySegmentName="seg_0" id="A09C03A9-C7B3-A81C-0E85-741BF2C409E5">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:09:56 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[REGEXP_LIKE(cep, '^[0-9]{8}$')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_ENDERECO_ESTADO" directorySegmentName="seg_0" id="CF566F0A-9ACC-97F6-CB71-100417D2FCCC">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:13:05 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[estado IN ('AC', 'AL', 'AP', 'AM', 'BA', 'CE', 'DF','ES', 'GO', 'MA', 'MT', 'MS', 'MG', 
+		'PA','PB', 'PR', 'PE', 'PI', 'RJ', 'RN', 'RS','RO', 'RR', 'SC', 'SP', 'SE','TO')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_ENDERECO_LATITUDE" directorySegmentName="seg_0" id="A7A76F71-97C0-65B2-E87A-43775BB11F17">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:18:29 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[latitude BETWEEN -90 AND 90]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_ENDERECO_LONGITUDE" directorySegmentName="seg_0" id="4DCDA3CD-8B65-38E9-BFCD-3BCD8993D8D4">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 17:18:29 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[longitude BETWEEN -180 AND 180]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

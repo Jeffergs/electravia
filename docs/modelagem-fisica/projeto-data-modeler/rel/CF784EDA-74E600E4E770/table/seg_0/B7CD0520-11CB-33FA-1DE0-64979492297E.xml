@@ -1,0 +1,130 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B7CD0520-11CB-33FA-1DE0-64979492297E" name="T_ELV_PAGAMENTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa o pagamento associado a uma recarga e seu estado de processamento]]></commentInRDBMS>
+<generatorID>DA9138A3-3F6A-17FD-347E-7885388F4E58</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_pagamento" id="AC3A1F62-A0CB-3989-4AA4-E4040C66474A">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>B1342F68-D645-68B2-F8F4-A9D165BB3C49</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_recarga" id="EB8AA0C1-1F6A-E5B7-D626-CB07BC3734CA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>6D50E206-5C9F-5FAF-3AD9-CB3E7942EBF9</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="05672DA0-9F57-9EAA-0ACD-E99DF72FE31F" referredColumn="7D4C8530-009A-3F88-F756-C716EE973FCC"/>
+</associations>
+</Column>
+<Column name="vl_total_pagamento" id="4091C1F3-4F58-C37F-5F37-039544DE3D22">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Valor total que deve ser pago pela recarga]]></commentInRDBMS>
+<generatorID>073E6D34-5567-94CE-F177-778589633E17</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_pagamento" id="D4702A11-94EE-CCB9-5317-04D240D3A94B">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Data e hora de realização do pagamento]]></commentInRDBMS>
+<generatorID>5C5C7A23-3E8B-399A-9CC1-50FDD4C756AA</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="st_pagamento" id="0B49D971-BD41-E333-63BB-E5558F1A87D1">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Estado do pagamento: PENDENTE, APROVADO, RECUSADO, CANCELADO OU ESTORNADO]]></commentInRDBMS>
+<generatorID>B4EE4339-94EB-6CFE-B07D-B54A5D30B544</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="64532992-B656-7B34-3C5F-F9D68A026352" name="T_ELV_PAGAMENTO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>FA069D80-F559-37F3-EA4F-35F56E5D272E</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AC3A1F62-A0CB-3989-4AA4-E4040C66474A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7933DF2D-4F09-CA65-6364-C11616EFFD6D" name="T_ELV_PAGAMENTO__IDX">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>B1F945AC-9DA3-BBAB-6C1E-7C45928B47AF</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="EB8AA0C1-1F6A-E5B7-D626-CB07BC3734CA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FC48DB59-8738-0913-B82A-6ED4E461ABDA" name="FK_RECARGA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>B1F945AC-9DA3-BBAB-6C1E-7C45928B47AF</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB8AA0C1-1F6A-E5B7-D626-CB07BC3734CA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_PAG_VL_TOTAL_PAGAMENTO" directorySegmentName="seg_0" id="3611BEA6-0BE0-0E5E-BC56-8D8010216EA0">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 12:24:46 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[vl_total_pagamento > 0]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_PAG_ST_PAGAMENTO" directorySegmentName="seg_0" id="2CACF270-8DD7-F584-C136-D0D8CAEFF8FB">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 12:25:59 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[st_pagamento IN ('PENDENTE','APROVADO','RECUSADO','CANCELADO','ESTORNADO')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

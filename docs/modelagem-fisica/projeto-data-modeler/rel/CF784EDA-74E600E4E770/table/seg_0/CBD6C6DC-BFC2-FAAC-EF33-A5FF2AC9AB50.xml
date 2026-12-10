@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CBD6C6DC-BFC2-FAAC-EF33-A5FF2AC9AB50" name="T_ELV_OPERADOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>08C797F8-E1F0-3439-DC0A-AD25D9F0A3C2</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_usuario" id="801B2DA4-25AE-F6E3-D1C8-738E5396C307">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>657E0EBD-3657-5CEC-3ACA-10D8A16E4372</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2E1E1338-5F66-CE05-0375-991A0043D49E" referredColumn="FC32C180-35F7-0971-1B41-E8EBB00ED106"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DF3D71B2-6AD6-9B5A-64D0-2427BBB36724" name="T_ELV_OPERADOR_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>754A5AD6-FF47-AC8B-F212-7C05376C2826</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="801B2DA4-25AE-F6E3-D1C8-738E5396C307"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="807D026A-1585-1830-3901-1B2153CBF679" name="FK_USUARIO_OPERADOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>89A7756D-37F2-6316-6B7B-A6F1EBC4B5FB</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="801B2DA4-25AE-F6E3-D1C8-738E5396C307"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

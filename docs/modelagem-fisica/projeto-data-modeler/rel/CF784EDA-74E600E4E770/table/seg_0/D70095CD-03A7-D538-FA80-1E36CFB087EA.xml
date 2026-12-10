@@ -1,0 +1,146 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D70095CD-03A7-D538-FA80-1E36CFB087EA" name="T_ELV_TRANSACAO_CARTEIRA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa uma movimentação financeira realizada sobre o saldo da carteira do motorista.]]></commentInRDBMS>
+<generatorID>FC030948-B0C2-C517-04F4-72A6D651A874</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_transacao_carteira" id="694D2D48-DAE4-DDE6-DC9C-8F7EDDB8B872">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>7F8098ED-8207-B3F4-13FA-25421C9A7460</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_meio_pagamento" id="8A3783A0-2984-A6D2-CEA4-109A5AD3535A">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>412E9B7A-F4DE-328A-A447-EBC420C40325</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FD815077-36BB-78A6-DCD7-D4F6D1B40776" referredColumn="EFA35B95-D2DD-2829-9481-58D68BA425D4"/>
+</associations>
+</Column>
+<Column name="tipo_transacao" id="C971EDCB-A2B6-BC1F-CBAD-8131C667C5D5">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Tipo da movimentação financeira realizada na carteira: deposito, pagamento ou estorno]]></commentInRDBMS>
+<generatorID>230DDC85-C938-5178-1359-56BCD84A68CE</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="metodo_transacao" id="3B0C8306-2D3E-0555-8F54-3FDD4ACAF69E">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Meio utilizado para realizar o depósito de valores na carteira: PIX ou cartão de crédito. metodo_transacao deve ser informado somente quando tipo_transacao = DEPOSITO.
+Para os demais tipos de transação, o atributo deve permanecer nulo. Logo é atributo opcional.]]></commentInRDBMS>
+<generatorID>B43D96F4-AC5D-3E4D-FC54-6E4B795ACC88</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>17</dataTypeSize>
+<ownDataTypeParameters>17,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="vl_transacao" id="A8F7440D-4547-C5F6-9877-D5570F7B2650">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Valor monetário da movimentação financeira realizada na carteira]]></commentInRDBMS>
+<generatorID>4DCCD2A7-54AD-975F-5D90-FDEB7C45700E</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_transacao" id="ED307E9F-0537-56BF-017A-80B31D5FD894">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Data e hora em que a movimentação financeira foi realizada na carteira]]></commentInRDBMS>
+<generatorID>72BD2E3D-570A-C2EA-E216-BD890BBABC6D</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="750D1332-097D-CBF1-4E3C-17355BC4563C" name="T_ELV_TRANSACAO_CARTEIRA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>DA67F0F4-1090-523A-F163-E451CE020D94</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="694D2D48-DAE4-DDE6-DC9C-8F7EDDB8B872"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1CEA7426-5BDB-B74C-179D-68884F31777B" name="FK_CARTEIRA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>65E1DD55-834C-A455-897D-E697F70DA27F</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8A3783A0-2984-A6D2-CEA4-109A5AD3535A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_T_CARTEIRA_TIPO_TRANSACAO" directorySegmentName="seg_0" id="254E4B1A-7213-4B1F-1237-20584557FDE1">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-05 07:45:57 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[tipo_transacao IN ('DEPOSITO','PAGAMENTO','ESTORNO')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_T_CARTEIRA_METODO_TRANSACAO" directorySegmentName="seg_0" id="7C903714-EAA9-4993-3A17-056759106DD1">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-05 07:48:45 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[(
+    (tipo_transacao = 'DEPOSITO'
+     AND metodo_transacao IN ('PIX', 'CARTAO_CREDITO'))
+    OR
+    (tipo_transacao IN ('PAGAMENTO', 'ESTORNO')
+     AND metodo_transacao IS NULL)
+)]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_T_CARTEIRA_VL_TRANSACAO" directorySegmentName="seg_0" id="0746F270-E0D1-C75B-4789-7080BFC0818B">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 16:43:09 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[vl_transacao > 0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

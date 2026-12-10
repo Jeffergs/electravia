@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="T ELV MOTORISTA ENDERECO T ELV MOTORISTA FK" directorySegmentName="seg_0" id="4E23BE9C-EB00-31DD-DE69-E1EC330968D6">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 21:11:14 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<sourcePk>D4CDF2B9-9B50-C239-F079-040B7C6FF55D</sourcePk>
+<identifying>true</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F9BBBF0A-04FE-4D91-AE4D-A6B49946A451</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1BB0D2A3-D071-7066-B5BA-C177A09A5DF4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

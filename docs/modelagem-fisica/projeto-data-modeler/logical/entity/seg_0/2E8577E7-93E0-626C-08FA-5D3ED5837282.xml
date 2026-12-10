@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2E8577E7-93E0-626C-08FA-5D3ED5837282" name="T ELV CARTEIRA">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:27:53 UTC</createdTime>
+<comment><![CDATA[Representa a carteira digital do motorista e o saldo financeiro disponível para utilização na plataforma.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id meio pagamento" id="B61E0EC2-AA83-1F77-A45B-88AC10596616">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 08:02:50 UTC</createdTime>
+<generatorID>ACF73FE6-88A7-AFC9-01C2-D2FB6B23E4D7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>BDBE75CC-7ECA-D452-980F-9FF5D7A02FEB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="saldo" id="609599A5-612D-674D-FFB3-322A44271429">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:28:12 UTC</createdTime>
+<comment><![CDATA[Valor monetário disponível na carteira para utilização em pagamentos.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt atualizacao" id="6C593479-70BC-7B02-9982-CE7020729531">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:28:58 UTC</createdTime>
+<comment><![CDATA[Data e hora da última atualização do saldo da carteira.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E38B1767-7412-DCCD-A00A-EA1AD6E7B2C3" name="T_ELV_CARTEIRA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 19:28:11 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B61E0EC2-AA83-1F77-A45B-88AC10596616</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

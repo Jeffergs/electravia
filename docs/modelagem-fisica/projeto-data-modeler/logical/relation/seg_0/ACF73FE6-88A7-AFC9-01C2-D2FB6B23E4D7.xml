@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="T ELV CARTEIRA T ELV MEIO PAGAMENTO FK" directorySegmentName="seg_0" id="ACF73FE6-88A7-AFC9-01C2-D2FB6B23E4D7">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 08:02:50 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<sourcePk>3161A887-BD65-229E-9B52-52DF3963B47E</sourcePk>
+<arc>E6092C7A-DF05-CFF4-2A23-F0CCA12D886E</arc>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9DE7D8AB-949C-F44E-495A-5FC97231DA65</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>2E8577E7-93E0-626C-08FA-5D3ED5837282</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

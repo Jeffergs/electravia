@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="T ELV ELETROPOSTO FAVORITO T ELV ELETROPOSTO FK" directorySegmentName="seg_0" id="8C98C8F9-8783-9BE5-36D5-E30981A9E804">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 21:13:44 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<sourcePk>44861C98-F4A8-7ED5-9ACE-040A17F144EF</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D2F20207-D2E9-524A-041E-7E79D97B3EBB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>6F5FC8F3-7072-A5E4-9D47-D77859663AFB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

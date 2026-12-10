@@ -1,0 +1,194 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="19D8ACD1-BFF2-3B8B-BC9E-0788C6347B16" name="T ELV VEICULO">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-21 13:52:33 UTC</createdTime>
+<comment><![CDATA[Representa um veículo elétrico cadastrado pelo motorista e suas características relevantes para autonomia e carregamento.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id veiculo" id="A7535819-C83D-D997-DB90-3A9110D97117">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:20:30 UTC</createdTime>
+<comment><![CDATA[Identificador único do veículo.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="T ELV MOTORISTA T ELV USUARIO id usuario" id="3F360B4B-E266-1D60-396F-F602705C6BDC">
+<createdBy>Home</createdBy>
+<createdTime>2026-09-30 23:17:53 UTC</createdTime>
+<generatorID>7972F28C-FCF4-0B97-1744-730526000EE4</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<referedAttribute>2BE81AAD-1719-AB0C-D15B-FF8C901FB39B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="marca" id="02561531-5B4B-2F2E-04C8-0F954AEAFA1C">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:20:43 UTC</createdTime>
+<comment><![CDATA[Marca do veículo.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="modelo" id="8F596ADD-1F1E-4E98-BAC5-6A37DCFC5C7B">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:20:56 UTC</createdTime>
+<comment><![CDATA[Modelo comercial do veículo.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="versao" id="C8C87BAC-F263-C909-5582-102FE5431F6F">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:21:04 UTC</createdTime>
+<comment><![CDATA[Versão ou configuração específica do modelo do veículo.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo veiculo" id="A6126290-CA46-2878-25A5-3D77F4673770">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:21:52 UTC</createdTime>
+<comment><![CDATA[Tipo de veículo elétrico: 
+CARRO, MOTO, SCOOTER, ONIBUS, PATINETE, CAMINHAO ou BICICLETA]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9</dataTypeSize>
+<ownDataTypeParameters>9,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="capacidade bateria kwh" id="D8FD6EED-45D1-3F76-FBFD-B4D5CE9B11C8">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:24:00 UTC</createdTime>
+<comment><![CDATA[Capacidade nominal da bateria do veículo, em quilowatt-hora (kWh).]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,4,1</ownDataTypeParameters>
+</Attribute>
+<Attribute name="velocidade_maxima_carregamento_kw" id="523CE783-68C0-5536-3BF5-2C6C63465378">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:24:56 UTC</createdTime>
+<comment><![CDATA[Potência máxima de carregamento que o veículo suporta, em quilowatts (kW).]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,4,1</ownDataTypeParameters>
+</Attribute>
+<Attribute name="autonomia km" id="734CD965-6DA9-9540-DC27-17538B144472">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:24:25 UTC</createdTime>
+<comment><![CDATA[Distância estimada que o veículo pode percorrer com uma carga completa, em quilômetros.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="placa" id="C77DA802-1210-418E-CD3B-0461A31785C7">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:21:25 UTC</createdTime>
+<comment><![CDATA[Placa de identificação do veículo.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cor" id="CBBA0FF5-F262-AA07-5EA4-9EB237EA4572">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:21:46 UTC</createdTime>
+<comment><![CDATA[Cor predominante do veículo.]]></comment>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7A0D1572-B3E5-71C7-61C3-C6EB930CB80E" name="T_ELV_VEICULO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-08-22 17:20:40 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="CF784EDA-0653-A18B-E3B2-74E600E4E770" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A7535819-C83D-D997-DB90-3A9110D97117</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

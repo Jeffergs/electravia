@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="181C1702-808E-0799-3D79-7211FCDCB208" name="T_ELV_CARTEIRA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa a carteira digital do motorista e o saldo financeiro disponível para utilização na plataforma]]></commentInRDBMS>
+<generatorID>2E8577E7-93E0-626C-08FA-5D3ED5837282</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_meio_pagamento" id="EFA35B95-D2DD-2829-9481-58D68BA425D4">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>B61E0EC2-AA83-1F77-A45B-88AC10596616</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0E0F0D4A-8374-D951-8AD2-B17BDB7D1106" referredColumn="0C275DA2-CC6D-BD41-7EDC-2711D19FA7A0"/>
+</associations>
+</Column>
+<Column name="saldo" id="8496E9AE-FF91-77F7-0505-4B2C86CAE0BE">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Valor monetário disponível na carteira para utilização em pagamentos]]></commentInRDBMS>
+<generatorID>609599A5-612D-674D-FFB3-322A44271429</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_atualizacao" id="E753D878-7924-ED37-14EF-F1ECC6C69241">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Data e hora da última atualização do saldo da carteira]]></commentInRDBMS>
+<generatorID>6C593479-70BC-7B02-9982-CE7020729531</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="923DCA66-6B2C-357A-070E-2F6D28F22E13" name="T_ELV_CARTEIRA_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>E38B1767-7412-DCCD-A00A-EA1AD6E7B2C3</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EFA35B95-D2DD-2829-9481-58D68BA425D4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2A7FB11A-8427-0281-8167-C8C79349BE10" name="FK_MEIO_PAGAMENTO_CARTEIRA">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>ACF73FE6-88A7-AFC9-01C2-D2FB6B23E4D7</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EFA35B95-D2DD-2829-9481-58D68BA425D4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_CARTEIRA_SALDO" directorySegmentName="seg_0" id="A6EF7081-22EA-908D-49A1-55B078AADC9C">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-05 16:38:32 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[saldo >= 0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

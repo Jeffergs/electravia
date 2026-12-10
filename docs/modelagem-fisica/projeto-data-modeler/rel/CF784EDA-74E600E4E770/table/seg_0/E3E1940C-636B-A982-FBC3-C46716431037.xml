@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E3E1940C-636B-A982-FBC3-C46716431037" name="T_ELV_MEIO_PAGAMENTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Um meio de pagamento não pode compor o mesmo pagamento mais de uma vez]]></commentInRDBMS>
+<generatorID>9DE7D8AB-949C-F44E-495A-5FC97231DA65</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_meio_pagamento" id="0C275DA2-CC6D-BD41-7EDC-2711D19FA7A0">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>BDBE75CC-7ECA-D452-980F-9FF5D7A02FEB</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_usuario" id="89D01D76-0857-1148-35E0-400D3525C29A">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>2440577D-98B1-CB12-1E97-B0697B3F2866</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D4125BFC-620D-6263-F4A7-F1FA424417B4" referredColumn="F5873E39-A44E-DE93-839E-97064405F848"/>
+</associations>
+</Column>
+<Column name="tipo_meio_pagamento" id="FA21DA63-7C51-DBF3-F0B1-809A95897593">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-07 16:13:03 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BF7BB4D7-735E-5C95-BEF5-BC4B7C0ED55A" name="T_ELV_MEIO_PAGAMENTO_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>3161A887-BD65-229E-9B52-52DF3963B47E</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0C275DA2-CC6D-BD41-7EDC-2711D19FA7A0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="67CF45DC-61B8-3BF8-7904-5D4FEBF589A8" name="FK_MOTORISTA_MEIO_PAGAMENTO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>F05BFB2B-CD51-9D2D-ED15-3F6C2311E833</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="89D01D76-0857-1148-35E0-400D3525C29A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="T_ELV_MEIO_PAGAMENTO_CK_1" directorySegmentName="seg_0" id="DEBE5D68-2FE9-B1FC-907E-23871055F552">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-07 16:14:07 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[tipo_meio_pagamento IN ('CARTEIRA','CARTAO_CREDITO')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="AC455F60-5AD0-CE8B-5FAB-B479639DF0F1" containerWithKeyObject="6B080484-ABD1-9436-9F20-B813433F4AB5" localFKIndex="12B1DDE0-BA9D-1AE2-7A74-293F3FFEB243" name="FK_ENDERECO">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>8B0EC6B6-A035-3F16-9A86-A1131FB42D3B</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<referredTableLongName>T_ELV_ENDERECO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>619078BC-0114-7737-5FF9-6BC0FE3C77EF</referredTableID>
+<keyObject>2EFA9F09-BD2C-D6D2-36DB-BE1FFB40B53A</keyObject>
+<referredKeyID>2EFA9F09-BD2C-D6D2-36DB-BE1FFB40B53A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_endereco</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

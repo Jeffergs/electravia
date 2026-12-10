@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4B16A84F-94C3-67AA-BBC7-7B8FEEB7DA6F" name="T_ELV_CARREGADOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[Representa um equipamento de recarga pertencente a um eletroposto e seu estado operacional]]></commentInRDBMS>
+<generatorID>BF9B2781-774A-CA99-F111-7BCA8129E288</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_carregador" id="375D7D89-2585-2B8B-6B52-C7CEC761800D">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>161261DA-70A7-77E4-0C79-90E6A2631A30</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_eletroposto" id="63BEE472-9C4B-F6A7-6341-9EDFEA7DE219">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>6AF179C9-3321-CEA3-363A-4D0604052B28</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A5FDC36C-6F4F-11DF-A27F-008894EB1C00" referredColumn="F64EBBBF-0E90-FEF7-AFB1-DC4FCDED7C32"/>
+</associations>
+</Column>
+<Column name="st_carregador" id="BF06931D-9FCE-2FA5-ADAB-C7D0CBBC914D">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<comment><![CDATA[
+
+]]></comment>
+<commentInRDBMS><![CDATA[Estado operacional do carregador: DISPONIVEL, OCUPADO, RESERVADO ou EM_MANUTENÇÃO]]></commentInRDBMS>
+<generatorID>327F8121-113E-55EC-DDF1-089A5BB00A46</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>13</dataTypeSize>
+<ownDataTypeParameters>13,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7D238468-2152-CC42-72F5-168E3442674F" name="T_ELV_CARREGADOR_PK">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>FB70083F-C4D3-CF5E-6DD8-3C7D9C8F8904</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="375D7D89-2585-2B8B-6B52-C7CEC761800D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1A72BFBF-EACB-A34C-BDFF-71B9BCF084A3" name="FK_ELETROPOSTO_CARREGADOR">
+<createdBy>Home</createdBy>
+<createdTime>2026-11-04 23:08:36 UTC</createdTime>
+<generatorID>2CB092EF-7F23-4200-6921-C9D3DF8D1D15</generatorID>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="63BEE472-9C4B-F6A7-6341-9EDFEA7DE219"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_CARREG_ST_CARREGADOR" directorySegmentName="seg_0" id="BAFA0B41-A883-1986-DE96-45BB22A25EAC">
+<createdBy>jefferson.gomes447</createdBy>
+<createdTime>2026-11-06 11:44:33 UTC</createdTime>
+<ownerDesignName>Modelagem ElectraViva</ownerDesignName>
+<rule><![CDATA[st_carregador IN ('DISPONIVEL','OCUPADO','RESERVADO','EM_MANUTENCAO')
+]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>
