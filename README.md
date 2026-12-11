@@ -137,6 +137,24 @@ Para melhor visualização da modelagem no navegador clique com o direto no mous
 
 Os arquivos originais do projeto, incluindo a estrutura editável do Oracle SQL Developer Data Modeler, estão disponíveis em `docs/modelagem-fisica/projeto-data-modeler/`.
 
+### Dicionário de dados
+
+O dicionário de dados foi elaborado no **Oracle SQL Developer Data Modeler** e apresenta a documentação das tabelas que compõem o modelo relacional do ElectraVia.
+
+O documento contém informações sobre:
+
+- Descrição e finalidade de cada tabela;
+- Nome e descrição dos atributos;
+- Tipos de dados e obrigatoriedade dos campos;
+- Chaves primárias e estrangeiras;
+- Índices e restrições de integridade.
+
+**Arquivos disponíveis:**
+
+- [Dicionário de dados (PDF)](docs/dicionario-dados/dicionario-dados.pdf)
+- [Relatório HTML do dicionário de dados](docs/dicionario-dados/html/AllTablesDetails_1_index.html)
+
+
 ### Scripts SQL
 
 O projeto também contém scripts para criação da estrutura física, inserção dos dados e execução de consultas SQL.
