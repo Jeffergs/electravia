@@ -42,7 +42,7 @@
 
 O **ElectraVia** é um projeto acadêmico de estruturação e tratamento de dados de estações de recarga para veículos elétricos. O trabalho reúne coleta de informações em fontes públicas, automação com Python, normalização e validação de dados, organização relacional e consultas SQL em Oracle Database 11g.
 
-O projeto parte de uma base pública de estações de recarga e utiliza informações complementares do site Eletropostos Brasil para preparar um conjunto de registros brasileiros. Os dados tratados são organizados em tabelas relacionais que compõem parte do modelo físico do ElectraVia.
+O projeto parte de uma base pública de estações de recarga e utiliza informações complementares do site Eletrospostos Brasil para preparar um conjunto de registros brasileiros. Os dados tratados são organizados em tabelas relacionais que compõem parte do modelo físico do ElectraVia.
 
 ⬆️ [Voltar ao índice](#indice)
 
@@ -67,7 +67,7 @@ Preparar um conjunto consistente de dados de eletropostos brasileiros para utili
 <a id="contexto"></a>
 # 🚨 Contexto e escopo
 
-O trabalho concentrou-se na preparação de dados de eletropostos localizados no Brasil. A base pública original foi convertida para Excel e filtrada manualmente para selecionar os registros brasileiros. Em seguida, os registros foram associados às páginas disponíveis no Eletropostos Brasil e submetidos a processamento automatizado e revisão humana.
+O trabalho concentrou-se na preparação de dados de eletropostos localizados no Brasil. A base pública original foi convertida para Excel e filtrada manualmente para selecionar os registros brasileiros. Em seguida, os registros foram associados às páginas disponíveis no Eletrospostos Brasil e submetidos a processamento automatizado e revisão humana.
 
 O escopo entregue contempla cinco tabelas relacionadas ao cadastro de eletropostos, endereços, carregadores e conectores. Portanto, o conjunto final não representa o povoamento integral de todas as entidades previstas no modelo físico.
 
@@ -79,7 +79,7 @@ O escopo entregue contempla cinco tabelas relacionadas ao cadastro de eletropost
 # 🔎 Fontes de dados
 
 - **Base pública de estações de recarga (Kaggle):** conjunto inicial utilizado para identificar os registros. A conversão para Excel e a filtragem dos registros brasileiros foram realizadas manualmente.
-- **[Eletropostos Brasil](https://eletropostosbrasil.com.br/):** fonte principal consultada para obter informações específicas das estações, por meio do sitemap e das páginas individuais.
+- **[Eletrospostos Brasil](https://eletrospostosbrasil.com.br/):** fonte principal consultada para obter informações específicas das estações, por meio do sitemap e das páginas individuais.
 - **[Geoapify](https://www.geoapify.com/):** fonte auxiliar para consultas geográficas e complementação de informações de endereço, como CEP, quando necessário.
 - **[IBGE — Malha Municipal 2025](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais.html):** referência geográfica utilizada na validação espacial de município e unidade federativa.
 
