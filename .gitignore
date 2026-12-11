@@ -3,9 +3,13 @@
 __pycache__/
 *.py[cod]
 logs/*.log
-data/raw/*
-data/processed/*
+
+
+# Malha municipal do IBGE
 data/reference/malha_ibge_2025/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
 !data/reference/malha_ibge_2025/.gitkeep
+
+# Manter a pasta processed no repositório
+!data/processed/
+!data/processed/.gitkeep
+
