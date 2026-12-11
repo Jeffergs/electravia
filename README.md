@@ -78,7 +78,7 @@ O escopo entregue contempla cinco tabelas relacionadas ao cadastro de eletropost
 <a id="fontes"></a>
 # 🔎 Fontes de dados
 
-- **Base pública de estações de recarga (Kaggle):** conjunto inicial utilizado para identificar os registros. A conversão para Excel e a filtragem dos registros brasileiros foram realizadas manualmente.
+- **[Base pública de estações de recarga](https://www.kaggle.com/datasets/nathanrocha/recarga-de-veculos-eltricos-brasil/code) (Kaggle):** conjunto inicial utilizado para identificar os registros. A conversão para Excel e a filtragem dos registros brasileiros foram realizadas manualmente.
 - **[Eletrospostos Brasil](https://eletrospostosbrasil.com.br/):** fonte principal consultada para obter informações específicas das estações, por meio do sitemap e das páginas individuais.
 - **[Geoapify](https://www.geoapify.com/):** fonte auxiliar para consultas geográficas e complementação de informações de endereço, como CEP, quando necessário.
 - **[IBGE — Malha Municipal 2025](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/15774-malhas.html):** referência geográfica utilizada na validação espacial de município e unidade federativa.
@@ -125,9 +125,12 @@ O fluxo de trabalho foi organizado em etapas automatizadas e manuais. Essa disti
 
 ## 1. Preparação da base inicial
 
-A base pública original foi obtida no Kaggle em formato CSV e importada para o Excel por meio do recurso **Dados → De Texto/CSV**. Durante a importação, foi selecionado o arquivo de origem e definido o ponto e vírgula (`;`) como delimitador. Em seguida, os registros foram filtrados manualmente para manter apenas os eletropostos localizados no Brasil.
+A [base pública original](https://www.kaggle.com/datasets/nathanrocha/recarga-de-veculos-eltricos-brasil/code)  foi obtida no Kaggle. Entre os arquivos disponibilizados, foi selecionado o `charging_stations_2025_world.csv` para utilização neste projeto.
 
-A planilha preparada é utilizada como entrada do primeiro script.
+O arquivo foi importado para o Excel por meio do recurso **Dados → De Texto/CSV**. Durante a importação, foi selecionado o arquivo de origem e definido o ponto e vírgula (`;`) como delimitador. Em seguida, a planilha foi salva no formato `.xlsx` e renomeada para `estações de carregamento br - 2025.xlsx`.
+
+Por fim, os registros foram filtrados manualmente, mantendo-se apenas os eletropostos localizados no Brasil.
+
 
 ## 2. Extração e processamento automatizado
 
