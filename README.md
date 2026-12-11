@@ -1,22 +1,98 @@
-# ElectraVia
+<div align="center">
 
-Projeto acadêmico de estruturação e tratamento de dados de estações de recarga para veículos elétricos. O trabalho combina coleta de informações, tratamento e validação de dados com Python, organização relacional e consultas SQL em Oracle Database 11g.
+# ⚡ ElectraVia
 
-O objetivo desta etapa foi preparar um conjunto consistente de dados de eletropostos brasileiros e utilizá-lo para alimentar parte do modelo relacional do ElectraVia.
+![Python](https://img.shields.io/badge/Python-Automation-blue?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Data_Processing-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-Geospatial-139C5A?style=for-the-badge)
+![Oracle](https://img.shields.io/badge/Oracle_Database-11g-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 
-## Visão geral
+<p>Projeto acadêmico de coleta, tratamento, validação e estruturação de dados de estações de recarga para veículos elétricos no Brasil.</p>
 
-O fluxo foi dividido em quatro partes:
+<p>📊 <strong>Dados finais:</strong> 71 eletropostos · 71 endereços · 81 carregadores</p>
+<p>🗄️ <strong>Banco de dados:</strong> Oracle Database 11g</p>
+<p>📐 <strong>Modelagem:</strong> <a href="https://jeffergs.github.io/electravia/">Modelagem física e dicionário de dados</a></p>
 
-1. **Preparação da base:** obtenção da base pública original no Kaggle, disponibilizada em formato CSV, e importação para o Excel por meio do recurso Dados → De Texto/CSV. Durante a importação, foi selecionado o arquivo no diretório de origem, definido o ponto e vírgula (;) como delimitador e, em seguida, os dados foram carregados na planilha.
-2. **Filtragem dos registros:**  seleção manual dos registros para manter apenas os eletropostos localizados no Brasil.
-3. **Processamento automatizado:** extração de informações das páginas do Eletropostos Brasil, normalização de campos, enriquecimento de dados de endereço e validações geográficas.
-4. **Revisão humana:** conferência dos resultados, correção de endereços e resolução manual de inconsistências restantes.
-5. **Preparação e carga SQL:** separação dos dados finais em cinco arquivos CSV e elaboração de comandos `INSERT` e consultas SQL.
+</div>
 
-> **Importante:** os arquivos em `data/result/` representam o resultado final após o processamento em Python e a revisão manual. Eles não são gerados integralmente pelos scripts: a revisão, a separação das cinco planilhas e a exportação para CSV foram etapas manuais complementares.
+---
 
-## Tecnologias e ferramentas
+# 📑 Índice
+
+<a id="indice"></a>
+
+1. [📝 Sobre o projeto](#sobre-o-projeto)
+2. [🎯 Objetivo](#objetivo)
+3. [🚨 Contexto e escopo](#contexto)
+4. [🔎 Fontes de dados](#fontes)
+5. [💻 Tecnologias e ferramentas](#tecnologias)
+6. [⚙️ Processo de tratamento dos dados](#processo)
+7. [📊 Resultado final](#resultado)
+8. [🗄️ Modelagem e banco de dados](#modelagem)
+9. [📂 Estrutura do repositório](#estrutura)
+10. [🚀 Como executar](#execucao)
+11. [⚠️ Limitações e considerações](#limitacoes)
+12. [🔐 Segurança e versionamento](#seguranca)
+
+---
+
+<a id="sobre-o-projeto"></a>
+# 📝 Sobre o projeto
+
+O **ElectraVia** é um projeto acadêmico de estruturação e tratamento de dados de estações de recarga para veículos elétricos. O trabalho reúne coleta de informações em fontes públicas, automação com Python, normalização e validação de dados, organização relacional e consultas SQL em Oracle Database 11g.
+
+O projeto parte de uma base pública de estações de recarga e utiliza informações complementares do site Eletropostos Brasil para preparar um conjunto de registros brasileiros. Os dados tratados são organizados em tabelas relacionais que compõem parte do modelo físico do ElectraVia.
+
+⬆️ [Voltar ao índice](#indice)
+
+---
+
+<a id="objetivo"></a>
+# 🎯 Objetivo
+
+Preparar um conjunto consistente de dados de eletropostos brasileiros para utilização em um modelo relacional, contemplando:
+
+- Coleta e associação de informações de estações de recarga;
+- Extração e normalização de dados de endereço e características dos equipamentos;
+- Validação geográfica de município e unidade federativa;
+- Identificação, registro e revisão de inconsistências;
+- Organização dos dados em arquivos CSV relacionais;
+- Modelagem física, povoamento e elaboração de consultas SQL.
+
+⬆️ [Voltar ao índice](#indice)
+
+---
+
+<a id="contexto"></a>
+# 🚨 Contexto e escopo
+
+O trabalho concentrou-se na preparação de dados de eletropostos localizados no Brasil. A base pública original foi convertida para Excel e filtrada manualmente para selecionar os registros brasileiros. Em seguida, os registros foram associados às páginas disponíveis no Eletropostos Brasil e submetidos a processamento automatizado e revisão humana.
+
+O escopo entregue contempla cinco tabelas relacionadas ao cadastro de eletropostos, endereços, carregadores e conectores. Portanto, o conjunto final não representa o povoamento integral de todas as entidades previstas no modelo físico.
+
+⬆️ [Voltar ao índice](#indice)
+
+---
+
+<a id="fontes"></a>
+# 🔎 Fontes de dados
+
+- **Base pública de estações de recarga (Kaggle):** conjunto inicial utilizado para identificar os registros. A conversão para Excel e a filtragem dos registros brasileiros foram realizadas manualmente.
+- **[Eletropostos Brasil](https://eletropostosbrasil.com.br/):** fonte principal consultada para obter informações específicas das estações, por meio do sitemap e das páginas individuais.
+- **[Geoapify](https://www.geoapify.com/):** fonte auxiliar para consultas geográficas e complementação de informações de endereço, como CEP, quando necessário.
+- **[IBGE — Malha Municipal 2025](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais.html):** referência geográfica utilizada na validação espacial de município e unidade federativa.
+
+A malha municipal do IBGE é composta por arquivos relacionados do shapefile. Para a leitura correta, mantenha juntos os arquivos `.shp`, `.shx`, `.dbf`, `.prj` e demais arquivos auxiliares.
+
+⬆️ [Voltar ao índice](#indice)
+
+---
+
+<a id="tecnologias"></a>
+# 💻 Tecnologias e ferramentas
+
+## Processamento e dados
 
 - **Python:** automação da extração, processamento, normalização e validação dos dados.
 - **Requests:** requisições HTTP às páginas e ao sitemap.
@@ -26,42 +102,48 @@ O fluxo foi dividido em quatro partes:
 - **Geoapify:** consulta geográfica auxiliar, utilizada quando necessário para complementar informações como CEP.
 - **Excel:** preparação inicial da base, revisão manual e organização das tabelas.
 - **CSV:** armazenamento dos cinco conjuntos finais de dados.
+
+## Banco de dados
+
 - **Oracle SQL Developer Data Modeler:** elaboração do modelo físico e geração do DDL.
-- **Oracle Database 11g / SQL Developer:** estruturação, povoamento e consultas SQL.
-- **IA generativa:** apoio na elaboração dos comandos de inserção SQL a partir dos CSVs, com necessidade de conferência dos resultados.
+- **Oracle Database 11g / SQL Developer:** criação da estrutura, povoamento e execução das consultas SQL.
 
-## Fontes de dados
+## Apoio ao desenvolvimento
 
-- **Base pública de estações de recarga:** conjunto inicial utilizado para identificar os registros brasileiros. A conversão para Excel e a filtragem por país foram realizadas manualmente.
-- **Eletropostos Brasil:** fonte principal consultada para obter informações específicas das estações, por meio do sitemap e das páginas individuais.
-- **Geoapify:** fonte auxiliar para consultas geográficas e complementação de informações de endereço quando necessário.
-- **IBGE — Malha Municipal 2025:** referência geográfica utilizada na validação espacial de município e unidade federativa.
+- **IA generativa:** apoio na elaboração dos comandos de inserção SQL a partir dos CSVs. Os comandos gerados foram conferidos antes da execução.
 
-A malha municipal do IBGE é composta por arquivos relacionados do shapefile. Para a leitura correta, mantenha juntos os arquivos `.shp`, `.shx`, `.dbf`, `.prj` e demais arquivos auxiliares.
+⬆️ [Voltar ao índice](#indice)
 
-## Fluxo de tratamento dos dados
+---
 
-### 1. Preparação da base inicial
+<a id="processo"></a>
+# ⚙️ Processo de tratamento dos dados
 
-A base pública original foi convertida para Excel e filtrada manualmente para manter os registros referentes ao Brasil. A planilha preparada é utilizada como entrada do primeiro script.
+O fluxo de trabalho foi organizado em etapas automatizadas e manuais. Essa distinção é importante: os arquivos finais não são produzidos integralmente pelos scripts, pois dependem também de revisão humana e preparação complementar.
 
-### 2. Extração e processamento automatizado
+## 1. Preparação da base inicial
 
-O script `extrair_dados_eletroposto.py` coordena o primeiro fluxo:
+A base pública original foi obtida no Kaggle em formato CSV e importada para o Excel por meio do recurso **Dados → De Texto/CSV**. Durante a importação, foi selecionado o arquivo de origem e definido o ponto e vírgula (`;`) como delimitador. Em seguida, os registros foram filtrados manualmente para manter apenas os eletropostos localizados no Brasil.
 
-- leitura dos registros da planilha de entrada;
-- obtenção das URLs disponíveis no sitemap do Eletropostos Brasil;
-- associação dos identificadores da base às páginas encontradas;
-- extração de informações das páginas, incluindo dados estruturados em JSON-LD e informações de conectores;
-- normalização de endereços, CEP, UF, padrões de conectores, corrente e potência;
-- consulta auxiliar ao Geoapify quando necessária;
-- validação geográfica com a malha municipal do IBGE;
-- identificação e registro de inconsistências;
-- deduplicação de endereços;
-- montagem das tabelas de saída e validações de integridade;
-- exportação da planilha processada.
+A planilha preparada é utilizada como entrada do primeiro script.
 
-O resultado é salvo em:
+## 2. Extração e processamento automatizado
+
+O script `extrair_dados_eletroposto.py` coordena o primeiro fluxo de processamento:
+
+- Leitura dos registros da planilha de entrada;
+- Obtenção das URLs disponíveis no sitemap do Eletropostos Brasil;
+- Associação dos identificadores da base às páginas encontradas;
+- Extração de informações das páginas, incluindo dados estruturados em JSON-LD e informações de conectores;
+- Normalização de endereços, CEP, UF, padrões de conectores, corrente e potência;
+- Consulta auxiliar ao Geoapify quando necessária;
+- Validação geográfica com a malha municipal do IBGE;
+- Identificação e registro de inconsistências;
+- Deduplicação de endereços;
+- Montagem das tabelas de saída e validações de integridade;
+- Exportação da planilha processada.
+
+A planilha gerada é salva em:
 
 ```text
 data/processed/estações de carregamento br - 2025_PROCESSADO.xlsx
@@ -69,31 +151,42 @@ data/processed/estações de carregamento br - 2025_PROCESSADO.xlsx
 
 O processamento também utiliza o diretório `logs/` para registrar informações de execução.
 
-### 3. Filtragem automatizada
+## 3. Filtragem automatizada
 
 O script `criar_planilha_eletropostos_validos.py` lê a planilha processada e seleciona os eletropostos que não possuem registros associados na aba `INCONSISTENCIAS`. Em seguida, mantém os registros relacionados de endereços, carregadores, conectores e associações.
 
-O resultado é salvo em:
+A saída é salva em:
 
 ```text
 data/processed/estações de carregamento br - 2025_PROCESSADO_SEM_INCONSISTENCIAS.xlsx
 ```
 
-Essa planilha é uma saída intermediária do processo, ainda sujeita à revisão humana.
+Essa planilha é uma saída intermediária do processo e ainda está sujeita à revisão humana.
 
-### 4. Revisão e preparação manual
+## 4. Revisão e preparação manual
 
 Após a filtragem automatizada, foi realizada uma revisão manual para:
 
-- conferir os registros selecionados;
-- corrigir informações de endereço;
-- identificar e resolver inconsistências remanescentes;
-- separar as cinco abas relacionais em planilhas individuais;
-- exportar cada planilha para CSV.
+- Conferir os registros selecionados;
+- Corrigir informações de endereço;
+- Identificar e resolver inconsistências remanescentes;
+- Separar as cinco abas relacionais em planilhas individuais;
+- Exportar cada planilha para CSV.
 
-Os cinco arquivos CSV finais estão em `data/result/` e são a referência utilizada na preparação do DML.
+Os cinco arquivos CSV finais são armazenados em `data/result/` e constituem a referência utilizada na preparação do DML.
 
-## Resultado final dos dados
+## 5. Preparação e carga SQL
+
+Com os CSVs finais, foram preparados os comandos de inserção e as consultas SQL. A estrutura do banco é criada pelo DDL e os registros são inseridos por meio do DML.
+
+> **Importante:** os arquivos em `data/result/` representam o resultado final após o processamento em Python e a revisão manual. A revisão, a separação das cinco planilhas e a exportação para CSV são etapas manuais complementares, não executadas integralmente pelos scripts.
+
+⬆️ [Voltar ao índice](#indice)
+
+---
+
+<a id="resultado"></a>
+# 📊 Resultado final
 
 Os arquivos finais representam cinco tabelas relacionais:
 
@@ -105,69 +198,68 @@ Os arquivos finais representam cinco tabelas relacionais:
 | `T_ELV_CONECTOR.csv` | Tipos de conectores | 4 |
 | `T_ELV_CARREGADOR_CONECTOR.csv` | Associação entre carregadores e conectores, com potência e quantidade | 81 |
 
-Os quantitativos acima correspondem às linhas de dados presentes nos CSVs deste repositório, sem contar os cabeçalhos.
+<sub>Os quantitativos correspondem às linhas de dados presentes nos CSVs deste repositório, sem contar os cabeçalhos.</sub>
 
-### Atributos simulados
+## Atributos simulados
 
-Alguns atributos operacionais não estavam disponíveis na fonte consultada e foram simulados para permitir a composição dos registros do modelo, como:
+Alguns atributos operacionais não estavam disponíveis nas fontes consultadas e foram simulados para permitir a composição dos registros do modelo, como:
 
-- método de desbloqueio;
-- taxa de ociosidade;
-- tolerância de ociosidade;
-- status do carregador.
+- Método de desbloqueio;
+- Taxa de ociosidade;
+- Tolerância de ociosidade;
+- Status do carregador.
 
-Esses valores são dados fictícios para fins acadêmicos e não devem ser interpretados como informações operacionais reais das estações.
+Esses valores são **dados fictícios para fins acadêmicos** e não devem ser interpretados como informações operacionais reais das estações.
 
-## Modelagem e banco de dados
+⬆️ [Voltar ao índice](#indice)
 
-O modelo físico foi desenvolvido no Oracle SQL Developer Data Modeler. O arquivo DDL contém a definição das tabelas, chaves primárias, chaves estrangeiras, restrições e demais estruturas do modelo.
+---
 
+<a id="modelagem"></a>
+# 🗄️ Modelagem e banco de dados
 
-## Modelagem e banco de dados
+O modelo físico do ElectraVia foi desenvolvido no **Oracle SQL Developer Data Modeler** e representa a estrutura do banco de dados, incluindo tabelas, atributos, relacionamentos, chaves e restrições de integridade.
 
-O modelo físico do ElectraVia foi desenvolvido no **Oracle SQL Developer Data Modeler**, contemplando as entidades, seus atributos, chaves primárias, chaves estrangeiras, restrições e relacionamentos necessários à estruturação do banco de dados.
+## Modelagem física e dicionário de dados
 
-### Modelagem física e dicionário de dados
+O dicionário de dados complementa a representação gráfica, apresentando a documentação dos elementos que compõem o modelo, incluindo:
 
-A modelagem física do ElectraVia foi desenvolvida no **Oracle SQL Developer Data Modeler** e representa a estrutura do banco de dados, incluindo tabelas, atributos, relacionamentos e restrições.
-
-O dicionário de dados complementa a representação gráfica, apresentando a documentação detalhada dos elementos que compõem o modelo, incluindo:
 - Descrição e finalidade de cada tabela;
 - Nome e descrição dos atributos;
 - Tipos de dados e obrigatoriedade dos campos;
 - Chaves primárias e estrangeiras;
 - Índices e restrições de integridade.
 
-Documentação disponível:
-- [Consultar modelagem física e dicionário de dados (HTML)](https://jeffergs.github.io/electravia/)
-  
-Os arquivos originais do projeto, incluindo a estrutura editável desenvolvida no Oracle SQL Developer Data Modeler, estão disponíveis em docs/modelagem-fisica/projeto-data-modeler/.
+📘 **Documentação:** [Consultar modelagem física e dicionário de dados (HTML)](https://jeffergs.github.io/electravia/)
 
+Os arquivos originais do projeto, incluindo a estrutura editável desenvolvida no Oracle SQL Developer Data Modeler, estão disponíveis em `docs/modelagem-fisica/projeto-data-modeler/`.
 
-### Scripts SQL
-
-O projeto também contém scripts para criação da estrutura física, inserção dos dados e execução de consultas SQL.
+## Scripts SQL
 
 | Arquivo | Finalidade |
 |---|---|
 | `database/electravia_ddl.sql` | Criação da estrutura física do banco de dados |
 | `database/electravia_dml.sql` | Inserção dos dados e consultas SQL |
 
-
 O DML contém consultas para:
 
-1. listar eletropostos com endereço completo, município e UF;
-2. contar eletropostos por estado;
-3. contar carregadores por eletroposto;
-4. agrupar conectores por padrão e tipo de corrente;
-5. identificar carregadores com potência igual ou superior a 50 kW;
-6. calcular a taxa média de ociosidade por método de desbloqueio;
-7. listar eletropostos com tolerância de ociosidade de até dois minutos;
-8. identificar a maior potência disponível em cada eletroposto.
+1. Listar eletropostos com endereço completo, município e UF;
+2. Contar eletropostos por estado;
+3. Contar carregadores por eletroposto;
+4. Agrupar conectores por padrão e tipo de corrente;
+5. Identificar carregadores com potência igual ou superior a 50 kW;
+6. Calcular a taxa média de ociosidade por método de desbloqueio;
+7. Listar eletropostos com tolerância de ociosidade de até dois minutos;
+8. Identificar a maior potência disponível em cada eletroposto.
 
-**Atenção:** o DDL contém comandos `DROP TABLE ... CASCADE CONSTRAINTS` para permitir a recriação das tabelas. Esses comandos removem tabelas existentes e seus dados. Execute o script somente em um esquema de desenvolvimento ou ambiente que possa ser recriado, nunca em uma base com dados que precisem ser preservados.
+> **Atenção:** o DDL contém comandos `DROP TABLE ... CASCADE CONSTRAINTS`. Esses comandos removem tabelas existentes e seus dados. Execute o script somente em um esquema de desenvolvimento ou ambiente que possa ser recriado, nunca em uma base com dados que precisem ser preservados.
 
-## Estrutura do repositório
+⬆️ [Voltar ao índice](#indice)
+
+---
+
+<a id="estrutura"></a>
+# 📂 Estrutura do repositório
 
 ```text
 ElectraVia/
@@ -177,18 +269,17 @@ ElectraVia/
 │
 ├── docs/
 │   ├── css/
-│   └── img/
+│   ├── img/
 │   ├── js/
-│   │── modelagem-fisica/
-│   │    ├── modelagem-fisica.png
-│   │    ├── modelagem-fisica.dmd
-│   │    ├── script_electravia.ddl
-│   │    └── projeto-data-modeler/
-│   │        └── [arquivos originais do projeto]
+│   └── modelagem-fisica/
+│       ├── modelagem-fisica.png
+│       ├── modelagem-fisica.dmd
+│       ├── script_electravia.ddl
+│       └── projeto-data-modeler/
+│           └── [arquivos originais do projeto]
 │   ├── AllTablesDetails_1_toc.html
 │   ├── AllTablesDetails_1.html
-│   ├── index.html
-│
+│   └── index.html
 │
 ├── data/
 │   ├── raw/
@@ -223,7 +314,7 @@ ElectraVia/
         └── services/
 ```
 
-### Organização dos módulos Python
+## Organização dos módulos Python
 
 | Diretório | Responsabilidade |
 |---|---|
@@ -233,18 +324,30 @@ ElectraVia/
 | `repositories/` | Leitura e exportação de planilhas Excel |
 | `scripts/` | Pontos de entrada que coordenam a execução dos fluxos |
 
-## Como executar
+⬆️ [Voltar ao índice](#indice)
 
-### Pré-requisitos
+---
+
+<a id="execucao"></a>
+# 🚀 Como executar
+
+## Pré-requisitos
 
 - Windows;
 - Python instalado;
 - Microsoft Excel instalado para o primeiro fluxo, que utiliza automação do Excel via `pywin32`;
-- chave de API do Geoapify;
-- acesso à internet;
-- planilha de entrada e arquivos da malha municipal do IBGE posicionados nas pastas indicadas.
+- Chave de API do Geoapify;
+- Acesso à internet;
+- Planilha de entrada e arquivos da malha municipal do IBGE posicionados nas pastas indicadas.
 
-### 1. Configurar a chave de API
+## 1. Clonar o repositório
+
+```powershell
+git clone <URL_DO_REPOSITORIO>
+cd ElectraVia
+```
+
+## 2. Configurar a chave de API
 
 Na raiz do projeto, copie `.env.example` para um arquivo chamado `.env` e preencha a chave:
 
@@ -254,7 +357,7 @@ GEOAPIFY_API_KEY=sua_chave_real
 
 Não compartilhe nem versione o arquivo `.env`.
 
-### 2. Criar e ativar o ambiente virtual
+## 3. Criar e ativar o ambiente virtual
 
 Execute os comandos a partir da raiz do repositório:
 
@@ -263,14 +366,14 @@ py -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
-### 3. Instalar as dependências
+## 4. Instalar as dependências
 
 ```powershell
 python -m pip install --upgrade pip
 pip install -r python/requirements.txt
 ```
 
-### 4. Executar a extração e o processamento
+## 5. Executar a extração e o processamento
 
 ```powershell
 python python/scripts/extrair_dados_eletroposto.py
@@ -278,7 +381,7 @@ python python/scripts/extrair_dados_eletroposto.py
 
 Esse comando gera a planilha processada em `data/processed/`.
 
-### 5. Executar a filtragem automatizada
+## 6. Executar a filtragem automatizada
 
 Depois que o primeiro script terminar:
 
@@ -288,19 +391,41 @@ python python/scripts/criar_planilha_eletropostos_validos.py
 
 Esse comando gera a planilha intermediária sem os eletropostos que possuem inconsistências registradas.
 
-### 6. Realizar a revisão manual e preparar os CSVs
+## 7. Realizar a revisão manual e preparar os CSVs
 
 Revise a planilha gerada, faça as correções necessárias, separe as cinco tabelas em planilhas individuais e exporte-as para CSV. Salve os arquivos finais em `data/result/`.
 
 Essa etapa manual é necessária para reproduzir o fluxo de preparação dos dados documentado neste projeto; ela não é executada automaticamente pelos dois scripts.
 
-### 7. Executar os scripts SQL
+## 8. Executar os scripts SQL
 
 No Oracle SQL Developer, conecte-se ao esquema de desenvolvimento e execute primeiro `database/electravia_ddl.sql`. Em seguida, execute `database/electravia_dml.sql` para inserir os registros e executar as consultas.
 
 Confira o ambiente e os comandos destrutivos do DDL antes da execução.
 
-## Segurança e versionamento
+⬆️ [Voltar ao índice](#indice)
+
+---
+
+<a id="limitacoes"></a>
+# ⚠️ Limitações e considerações
+
+Este é um projeto acadêmico. A coleta depende da disponibilidade e da estrutura das páginas da fonte externa; portanto, os resultados refletem as informações encontradas e tratadas durante a execução. A revisão humana foi utilizada como etapa complementar de controle de qualidade.
+
+Além disso:
+
+- A preparação inicial da base e a seleção dos registros brasileiros são etapas manuais;
+- A filtragem automatizada não substitui a revisão humana;
+- A preparação dos cinco CSVs finais depende de separação e exportação manual;
+- Alguns atributos operacionais são simulados e não representam dados reais das estações;
+- O conjunto final documentado contém dados de cinco tabelas e não corresponde ao povoamento integral de todas as entidades previstas no modelo físico.
+
+⬆️ [Voltar ao índice](#indice)
+
+---
+
+<a id="seguranca"></a>
+# 🔐 Segurança e versionamento
 
 - Não publique `.env` nem chaves de API.
 - O arquivo `.env.example` contém apenas o nome da variável necessária.
@@ -308,8 +433,4 @@ Confira o ambiente e os comandos destrutivos do DDL antes da execução.
 - Os CSVs de `data/result/` são os dados finais utilizados no DML.
 - Os dados simulados devem ser identificados como fictícios em qualquer análise ou apresentação.
 
-## Escopo e limitações
-
-Este é um projeto acadêmico. A coleta depende da disponibilidade e da estrutura das páginas da fonte externa, e os resultados refletem as informações encontradas e tratadas durante a execução. A revisão humana foi utilizada como etapa complementar de controle de qualidade.
-
-O conjunto final documentado neste repositório contém dados de cinco tabelas relacionadas ao cadastro de eletropostos, endereços, carregadores e conectores. Ele não representa, por si só, o povoamento integral de todas as entidades previstas no modelo físico.
+⬆️ [Voltar ao índice](#indice)
