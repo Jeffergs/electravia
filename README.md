@@ -187,27 +187,18 @@ ElectraVia/
 ├── .gitignore
 │
 ├── docs/
+│   ├── css/
+│   └── img/
+│   ├── js/
 │   │── modelagem-fisica/
 │   │    ├── modelagem-fisica.png
 │   │    ├── modelagem-fisica.dmd
 │   │    ├── script_electravia.ddl
 │   │    └── projeto-data-modeler/
 │   │        └── [arquivos originais do projeto]
-│   │
-│   └── dicionario-dados.pdf
-│         └── html/
-│             ├── AllTablesDetails_1.html
-│             ├── AllTablesDetails_1_index.html
-│             ├── AllTablesDetails_1_toc.html
-│             ├── css/
-│             │   ├── osddm_main.css
-│             │   ├── osddm_toc_tree.css
-│             │   └── osddm_vs.css
-│             ├── js/
-│             │   └── toc_filter.js
-│             └── img/
-│                 ├── disclosecollapsed_ena.png
-│                 └── discloseexpanded_ena.png
+│   ├── AllTablesDetails_1_toc.html
+│   ├── AllTablesDetails_1.html
+│   ├── index.html
 │
 │
 ├── data/
