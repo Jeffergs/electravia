@@ -224,7 +224,7 @@ O modelo físico do ElectraVia foi desenvolvido no **Oracle SQL Developer Data M
 
 ## Modelagem física e dicionário de dados
 
-O dicionário de dados complementa a representação gráfica, apresentando a documentação dos elementos que compõem o modelo, incluindo:
+O dicionário de dados complementa a representação gráfica (modelagem física), apresentando a documentação dos elementos que compõem o modelo, incluindo:
 
 - Descrição e finalidade de cada tabela;
 - Nome e descrição dos atributos;
