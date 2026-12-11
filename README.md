@@ -127,32 +127,21 @@ O modelo físico foi desenvolvido no Oracle SQL Developer Data Modeler. O arquiv
 
 O modelo físico do ElectraVia foi desenvolvido no **Oracle SQL Developer Data Modeler**, contemplando as entidades, seus atributos, chaves primárias, chaves estrangeiras, restrições e relacionamentos necessários à estruturação do banco de dados.
 
-### Diagrama da modelagem física
+### Modelagem física e dicionário de dados
 
-A imagem abaixo apresenta a modelagem física completa do projeto.
+A modelagem física do ElectraVia foi desenvolvida no **Oracle SQL Developer Data Modeler** e representa a estrutura do banco de dados, incluindo tabelas, atributos, relacionamentos e restrições.
 
-![Modelagem Física do ElectraVia](docs/modelagem-fisica/modelagem-fisica.png)
-
-Para melhor visualização da modelagem no navegador clique com o direto no mouse em cima dela e selecione a opção "abrir imagem em uma nova guia".
-
-Os arquivos originais do projeto, incluindo a estrutura editável do Oracle SQL Developer Data Modeler, estão disponíveis em `docs/modelagem-fisica/projeto-data-modeler/`.
-
-### Dicionário de dados
-
-O dicionário de dados foi elaborado no **Oracle SQL Developer Data Modeler** e apresenta a documentação das tabelas que compõem o modelo relacional do ElectraVia.
-
-O documento contém informações sobre:
-
+O dicionário de dados complementa a representação gráfica, apresentando a documentação detalhada dos elementos que compõem o modelo, incluindo:
 - Descrição e finalidade de cada tabela;
 - Nome e descrição dos atributos;
 - Tipos de dados e obrigatoriedade dos campos;
 - Chaves primárias e estrangeiras;
 - Índices e restrições de integridade.
 
-**Arquivos disponíveis:**
-
-- [Dicionário de dados (PDF)](docs/dicionario-dados/dicionario-dados.pdf)
-- [Relatório HTML do dicionário de dados](docs/dicionario-dados/html/AllTablesDetails_1_index.html)
+Documentação disponível:
+- [Consultar modelagem física e dicionário de dados (HTML)](https://jeffergs.github.io/electravia/)
+  
+Os arquivos originais do projeto, incluindo a estrutura editável desenvolvida no Oracle SQL Developer Data Modeler, estão disponíveis em docs/modelagem-fisica/projeto-data-modeler/.
 
 
 ### Scripts SQL
