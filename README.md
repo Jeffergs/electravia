@@ -81,9 +81,11 @@ O escopo entregue contempla cinco tabelas relacionadas ao cadastro de eletropost
 - **Base pública de estações de recarga (Kaggle):** conjunto inicial utilizado para identificar os registros. A conversão para Excel e a filtragem dos registros brasileiros foram realizadas manualmente.
 - **[Eletrospostos Brasil](https://eletrospostosbrasil.com.br/):** fonte principal consultada para obter informações específicas das estações, por meio do sitemap e das páginas individuais.
 - **[Geoapify](https://www.geoapify.com/):** fonte auxiliar para consultas geográficas e complementação de informações de endereço, como CEP, quando necessário.
-- **[IBGE — Malha Municipal 2025](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais.html):** referência geográfica utilizada na validação espacial de município e unidade federativa.
+- **[IBGE — Malha Municipal 2025](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/15774-malhas.html):** referência geográfica utilizada na validação espacial de município e unidade federativa.
 
-A malha municipal do IBGE é composta por arquivos relacionados do shapefile. Para a leitura correta, mantenha juntos os arquivos `.shp`, `.shx`, `.dbf`, `.prj` e demais arquivos auxiliares.
+A malha municipal é disponibilizada pelo IBGE em arquivos Shapefile. Devido ao tamanho dos arquivos, eles não estão armazenados diretamente neste repositório.
+
+Baixe a malha de municípios do Brasil. Após o download, extraia todos os arquivos para data/reference/malha_ibge_2025/. Mantenha juntos os componentes do Shapefile, incluindo s `.shp`, `.shx`, `.dbf`, `.prj` e demais arquivos auxiliares.
 
 ⬆️ [Voltar ao índice](#indice)
 
@@ -289,6 +291,7 @@ ElectraVia/
 │   │   └── estações de carregamento br - 2025_PROCESSADO_SEM_INCONSISTENCIAS.xlsx
 │   ├── reference/
 │   │   └── malha_ibge_2025/
+│   │       └── (arquivos obtidos no site do IBGE porque excedem o espaço permitido em repositório do GitHub)
 │   └── result/
 │       ├── T_ELV_ELETROPOSTO.csv
 │       ├── T_ELV_ENDERECO.csv
@@ -347,7 +350,23 @@ git clone <URL_DO_REPOSITORIO>
 cd ElectraVia
 ```
 
-## 2. Configurar a chave de API
+## 2. Obter os dados de referência do IBGE
+
+A malha municipal não está incluída no repositório devido ao tamanho dos arquivos.
+
+1. Acesse a página oficial de [Malhas Territoriais do IBGE](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/15774-malhas.html).
+2. Faça o download da malha de municípios do Brasil.
+3. Extraia os arquivos para o seguinte diretório:
+
+```text
+data/reference/malha_ibge_2025/
+```
+
+4. Verifique se o arquivo `BR_Municipios_2025.shp` e seus arquivos complementares estão presentes no diretório.
+
+**Importante:** mantenha todos os componentes do Shapefile juntos para permitir a leitura e a validação geográfica pelo GeoPandas.
+
+## 3. Configurar a chave de API
 
 Na raiz do projeto, copie `.env.example` para um arquivo chamado `.env` e preencha a chave:
 
@@ -357,7 +376,7 @@ GEOAPIFY_API_KEY=sua_chave_real
 
 Não compartilhe nem versione o arquivo `.env`.
 
-## 3. Criar e ativar o ambiente virtual
+## 4. Criar e ativar o ambiente virtual
 
 Execute os comandos a partir da raiz do repositório:
 
@@ -366,14 +385,14 @@ py -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
-## 4. Instalar as dependências
+## 5. Instalar as dependências
 
 ```powershell
 python -m pip install --upgrade pip
 pip install -r python/requirements.txt
 ```
 
-## 5. Executar a extração e o processamento
+## 6. Executar a extração e o processamento
 
 ```powershell
 python python/scripts/extrair_dados_eletroposto.py
@@ -381,7 +400,7 @@ python python/scripts/extrair_dados_eletroposto.py
 
 Esse comando gera a planilha processada em `data/processed/`.
 
-## 6. Executar a filtragem automatizada
+## 7. Executar a filtragem automatizada
 
 Depois que o primeiro script terminar:
 
@@ -391,13 +410,13 @@ python python/scripts/criar_planilha_eletropostos_validos.py
 
 Esse comando gera a planilha intermediária sem os eletropostos que possuem inconsistências registradas.
 
-## 7. Realizar a revisão manual e preparar os CSVs
+## 8. Realizar a revisão manual e preparar os CSVs
 
 Revise a planilha gerada, faça as correções necessárias, separe as cinco tabelas em planilhas individuais e exporte-as para CSV. Salve os arquivos finais em `data/result/`.
 
 Essa etapa manual é necessária para reproduzir o fluxo de preparação dos dados documentado neste projeto; ela não é executada automaticamente pelos dois scripts.
 
-## 8. Executar os scripts SQL
+## 9. Executar os scripts SQL
 
 No Oracle SQL Developer, conecte-se ao esquema de desenvolvimento e execute primeiro `database/electravia_ddl.sql`. Em seguida, execute `database/electravia_dml.sql` para inserir os registros e executar as consultas.
 
